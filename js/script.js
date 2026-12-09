@@ -1,49 +1,27 @@
 (() => {
-  const menuButton = document.querySelector(".menu-toggle");
-  const nav = document.querySelector("#primary-nav");
+  const button = document.querySelector(".menu-button");
+  const nav = document.querySelector("#site-nav");
 
-  if (menuButton && nav) {
-    menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
-      menuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
-      nav.classList.toggle("is-open", !isOpen);
+  if (button && nav) {
+    const closeMenu = () => {
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-label", "Open menu");
+      nav.classList.remove("is-open");
+    };
+
+    button.addEventListener("click", () => {
+      const open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      button.setAttribute("aria-label", open ? "Open menu" : "Close menu");
+      nav.classList.toggle("is-open", !open);
     });
 
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open navigation");
-        nav.classList.remove("is-open");
-      });
-    });
-
-    document.addEventListener("keydown", (event) => {
+    nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", event => {
       if (event.key === "Escape") {
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open navigation");
-        nav.classList.remove("is-open");
-        menuButton.focus();
+        closeMenu();
+        button.focus();
       }
-    });
-  }
-
-  const form = document.querySelector("#contact-form");
-  if (form) {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const data = new FormData(form);
-      const subject = "Shopify project enquiry from " + data.get("name");
-      const body = [
-        "Name: " + data.get("name"),
-        "Email: " + data.get("email"),
-        "Project type: " + data.get("project"),
-        "",
-        "Project details:",
-        data.get("message")
-      ].join("\n");
-      window.location.href = "mailto:iamhollyhennie@gmail.com?subject=" +
-        encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     });
   }
 
