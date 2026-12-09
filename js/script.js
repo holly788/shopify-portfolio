@@ -1,6 +1,6 @@
 (() => {
-  const button = document.querySelector(".menu-button");
-  const nav = document.querySelector("#site-nav");
+  const button = document.querySelector(".menu-toggle");
+  const nav = document.querySelector("#primary-nav");
 
   if (button && nav) {
     const closeMenu = () => {
