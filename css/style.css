@@ -153,7 +153,9 @@ button{font:inherit}
  .hero h1{font-size:clamp(61px,13.5vw,82px)}
  .hero-description{max-width:330px;font-size:11px}
  .campaign-frame{padding:9px}
- .campaign-top,.campaign-caption{font-size:6px;letter-spacing:.08em}\n .campaign-image{max-height:340px}\n .campaign-image img{height:clamp(240px,72vw,330px)}
+ .campaign-top,.campaign-caption{font-size:6px;letter-spacing:.08em}
+ .campaign-image{max-height:340px}
+ .campaign-image img{height:clamp(240px,72vw,330px)}
  .hero-bottom{font-size:6px;letter-spacing:.07em}
  .brand-intro{padding:44px 0}
  .intro-grid{display:block}
