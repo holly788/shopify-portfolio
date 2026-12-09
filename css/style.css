@@ -1,5 +1,5 @@
 /* ENIOLA — website design and development identity */
-:root{--red:#ed101c;--red-dark:#b51219;--ink:#090909;--muted:#aaa;--line:#292929;--soft:#111;--paper:#080808;--sans:"DM Sans",Arial,sans-serif;--display:"Sora","DM Sans",Arial,sans-serif}
+:root{--red:#ed101c;--red-dark:#b51219;--ink:#090909;--muted:#aaa;--line:#292929;--soft:#111;--paper:#080808;--sans:"DM Sans",Arial,sans-serif;--display:"Playfair Display",Georgia,serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:125px}
 body{margin:0;background:var(--paper);color:#f7f7f7;font:400 14px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
@@ -27,8 +27,8 @@ button{font:inherit}
 .category-nav a{color:#eee;font-size:8px;font-weight:800;letter-spacing:.14em;transition:color .18s}
 .category-nav a:hover{color:var(--red)}
 .menu-toggle{display:none}
-.hero{display:grid;grid-template-columns:.88fr 1.12fr;gap:0;padding-top:28px}
-.hero-heading{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:490px;padding:clamp(30px,5vw,74px);background:#111;color:#fff;border:1px solid #282828;box-shadow:inset 5px 0 0 var(--red)}
+.hero{display:grid;grid-template-columns:.88fr 1.12fr;gap:0;padding-top:18px}
+.hero-heading{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:420px;padding:clamp(26px,4vw,58px);background:#111;color:#fff;border:1px solid #282828;box-shadow:inset 5px 0 0 var(--red)}
 .eyebrow{margin:0 0 17px;color:#aaa;font-size:8px;font-weight:800;letter-spacing:.17em}
 .eyebrow span{margin-left:8px;opacity:.7}
 .hero-heading .eyebrow{color:#ffe2e3}
@@ -38,21 +38,21 @@ button{font:inherit}
 .solid-link{display:inline-flex;align-items:center;gap:25px;padding:14px 17px;background:#111;color:#fff;font-size:8px;font-weight:800;letter-spacing:.13em;transition:background .18s}
 .solid-link:hover{background:#333}
 .solid-link span{font-size:14px}
-.campaign-frame{min-width:0;padding:15px;background:#121212;border:1px solid #292929}
+.campaign-frame{min-width:0;padding:12px;background:#121212;border:1px solid #292929;align-self:stretch}
 .campaign-top,.campaign-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:3px 0 12px;color:#bbb;font-size:8px;font-weight:800;letter-spacing:.13em}
-.campaign-image{display:block;background:#fff}
-.campaign-image img{width:100%;height:auto;object-fit:contain;transition:none}
-.campaign-caption{padding:12px 0 1px;border:0}
+.campaign-image{display:flex;align-items:center;justify-content:center;max-height:440px;overflow:hidden;background:#121212}
+.campaign-image img{width:100%;height:clamp(300px,35vw,420px);object-fit:contain;transition:none}
+.campaign-caption{padding:8px 0 0;border:0}
 .campaign-caption strong{color:#fff}
 .campaign-caption a{color:#fff;display:grid;width:28px;height:28px;place-items:center;border:1px solid #ccc;border-radius:50%;font-size:14px}
-.hero-bottom{grid-column:1/-1;display:flex;justify-content:space-between;gap:15px;padding:13px 0 16px;border-bottom:1px solid var(--line);color:#aaa;font-size:7px;font-weight:800;letter-spacing:.15em}
-.brand-intro{padding:76px 0;background:#111;border-top:1px solid #292929;border-bottom:1px solid #292929}
+.hero-bottom{grid-column:1/-1;display:flex;justify-content:space-between;gap:15px;padding:9px 0 11px;border-bottom:1px solid var(--line);color:#aaa;font-size:7px;font-weight:800;letter-spacing:.15em}
+.brand-intro{padding:52px 0;background:#111;border-top:1px solid #292929;border-bottom:1px solid #292929}
 .intro-grid{display:grid;grid-template-columns:.6fr 1.7fr .7fr;gap:45px;align-items:start}
 .intro-grid .eyebrow{margin-top:10px}
 .intro-grid h2{max-width:780px;margin:0;font-family:var(--display);font-size:clamp(36px,4.6vw,62px);font-weight:600;line-height:1.08;letter-spacing:-.02em;text-transform:uppercase}
 .intro-grid h2 em{color:var(--red);font-style:normal}
 .intro-copy{margin:7px 0 0;color:#bbb;font-size:11px;line-height:1.9}
-.section{padding:95px 0}
+.section{padding:72px 0}
 .section-top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:38px}
 .section-top .eyebrow{margin-bottom:14px}
 .section-top h2{margin:0;font-family:var(--display);font-size:clamp(46px,6vw,78px);font-weight:600;line-height:.98;letter-spacing:-.025em}
@@ -72,7 +72,7 @@ button{font:inherit}
 .feature-details dd{margin:0;font-size:10px;font-weight:600}
 .password-note{margin:10px 0 0;color:#888;font-size:9px}
 .password-note code{padding:3px 6px;background:#f2f2f2}
-.gallery-heading{display:flex;justify-content:space-between;align-items:end;margin:85px 0 27px;padding-top:27px;border-top:1px solid var(--line)}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;margin:60px 0 22px;padding-top:20px;border-top:1px solid var(--line)}
 .gallery-heading .eyebrow{margin:0 25px 5px 0}
 .gallery-heading h3{margin:0;font-family:var(--display);font-size:clamp(32px,4.5vw,58px);font-weight:600;line-height:1;letter-spacing:-.02em}
 .gallery-heading h3 em{color:var(--red);font-style:normal}
@@ -126,7 +126,7 @@ button{font:inherit}
 @media(max-width:900px){
  .container{width:calc(100% - 48px)}
  .hero{grid-template-columns:1fr 1fr}
- .hero-heading{min-height:390px;padding:30px}
+ .hero-heading{min-height:360px;padding:26px}
  .hero h1{font-size:clamp(52px,7vw,76px)}
  .intro-grid{grid-template-columns:.45fr 1.55fr;gap:25px}
  .intro-copy{grid-column:2;max-width:460px}
@@ -149,17 +149,17 @@ button{font:inherit}
  .category-nav.is-open{display:flex}
  .category-nav a{padding:13px 2px;border-bottom:1px solid #eee;font-size:9px}
  .hero{grid-template-columns:1fr;padding-top:16px}
- .hero-heading{min-height:340px;padding:28px 23px}
+ .hero-heading{min-height:315px;padding:25px 21px}
  .hero h1{font-size:clamp(61px,13.5vw,82px)}
  .hero-description{max-width:330px;font-size:11px}
  .campaign-frame{padding:9px}
- .campaign-top,.campaign-caption{font-size:6px;letter-spacing:.08em}
+ .campaign-top,.campaign-caption{font-size:6px;letter-spacing:.08em}\n .campaign-image{max-height:340px}\n .campaign-image img{height:clamp(240px,72vw,330px)}
  .hero-bottom{font-size:6px;letter-spacing:.07em}
- .brand-intro{padding:57px 0}
+ .brand-intro{padding:44px 0}
  .intro-grid{display:block}
  .intro-grid h2{font-size:39px}
  .intro-copy{margin-top:17px}
- .section{padding:65px 0}
+ .section{padding:54px 0}
  .section-top{display:block;margin-bottom:27px}
  .section-top h2{font-size:51px}
  .section-top>p{margin-top:15px}
