@@ -95,7 +95,7 @@ button{font:inherit}
 .scope-note{max-width:730px;margin:17px 0 0;color:#7b7b7b;font-size:9px;line-height:1.9}
 .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(45px,9vw,125px);align-items:center}
 .about-image{min-height:410px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f1f1f1}
-.about-monogram{font-family:var(--display);font-size:clamp(160px,23vw,270px);font-weight:700;line-height:.85;color:var(--red)}
+.about-monogram{width:min(62%,270px);color:var(--red)}\n.about-monogram svg{display:block;width:100%;height:auto}
 .about-image p{margin:25px 0 0;color:#777;font-size:8px;font-weight:800;line-height:1.8;letter-spacing:.15em;text-align:center}
 .about-copy h2{margin:0 0 23px;font-family:var(--display);font-size:clamp(62px,7vw,94px);font-weight:600;line-height:.9;letter-spacing:-.02em}
 .about-copy h2 em{color:var(--red);font-style:normal}
