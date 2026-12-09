@@ -243,3 +243,25 @@ button{font:inherit}
 .campaign-caption {
   letter-spacing: .14em;
 }
+
+
+/* Gallery image captions: bold white for clear contrast */
+.lookbook-card figcaption {
+  color: #fff !important;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 900 !important;
+  letter-spacing: .14em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .25);
+}
+.lookbook-card figcaption span {
+  color: var(--red) !important;
+  font-weight: 900 !important;
+}
+@media (max-width: 640px) {
+  .lookbook-card figcaption {
+    font-size: 7px;
+    font-weight: 900 !important;
+    letter-spacing: .08em;
+  }
+}
