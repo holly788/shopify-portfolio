@@ -1,15 +1,16 @@
-# Holly Eniola portfolio
+# Holly Eniola — Shopify Portfolio
 
-This is the updated single-page portfolio website.
+A responsive, editorial-style portfolio showcasing Shopify store setup, theme customisation and product organisation.
 
 ## Files
-- `index.html` — page content and the Haven & Hue case study.
-- `css/style.css` — site styling and responsive case-study layout.
-- `js/script.js` — existing contact-form behaviour (unchanged).
-- `images/` — Haven & Hue screenshots used in the portfolio.
+- `index.html` — portfolio content and Haven & Hue case study.
+- `css/style.css` — responsive visual styling.
+- `js/script.js` — accessible mobile navigation and current footer year.
+- `images/` — existing Haven & Hue project screenshots.
 
-## Publishing
-Upload the contents of this folder to the root of the existing GitHub repository, keeping the folder structure intact. `index.html` must remain at the repository root.
+## Important
+Keep the existing `images/` folder in the repository. The HTML references the images using their current filenames and relative paths.
 
-## Haven & Hue project note
-Haven & Hue is a self-directed Shopify development-store demonstration. Product names, prices and imagery are illustrative; no supplier, inventory or live fulfilment arrangements are represented.
+Haven & Hue is a self-directed Shopify development-store demonstration, not a client project. Product names, prices and imagery are illustrative. No supplier, inventory or live fulfilment arrangements are represented.
+
+The contact links open the visitor's email application; there is no website form backend.
