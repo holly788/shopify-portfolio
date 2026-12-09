@@ -38,10 +38,10 @@ button{font:inherit}
 .solid-link{display:inline-flex;align-items:center;gap:25px;padding:14px 17px;background:#111;color:#fff;font-size:8px;font-weight:800;letter-spacing:.13em;transition:background .18s}
 .solid-link:hover{background:#333}
 .solid-link span{font-size:14px}
-.campaign-frame{min-width:0;padding:12px;background:#121212;border:1px solid #292929;align-self:stretch}
+.campaign-frame{min-width:0;padding:12px;background:#121212;border:1px solid #292929;align-self:start}
 .campaign-top,.campaign-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:3px 0 12px;color:#bbb;font-size:8px;font-weight:800;letter-spacing:.13em}
-.campaign-image{display:flex;align-items:center;justify-content:center;max-height:440px;overflow:hidden;background:#121212}
-.campaign-image img{width:100%;height:clamp(300px,35vw,420px);object-fit:contain;transition:none}
+.campaign-image{display:flex;align-items:center;justify-content:center;max-height:none;overflow:hidden;background:#121212}
+.campaign-image img{display:block;width:100%;height:clamp(300px,31vw,410px);object-fit:contain;transition:none}
 .campaign-caption{padding:8px 0 0;border:0}
 .campaign-caption strong{color:#fff}
 .campaign-caption a{color:#fff;display:grid;width:28px;height:28px;place-items:center;border:1px solid #ccc;border-radius:50%;font-size:14px}
@@ -191,3 +191,41 @@ button{font:inherit}
  .footer-bottom{flex-wrap:wrap;font-size:6px;letter-spacing:.06em}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* ENIOLA — modern editorial serif display system */
+.hero h1,
+.intro-grid h2,
+.section-top h2,
+.feature-details h3,
+.gallery-heading h3,
+.service-card h3,
+.about-copy h2,
+.contact-wrap h2 {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+.hero h1 {
+  font-size: clamp(48px, 5.4vw, 78px);
+  line-height: .98;
+}
+.hero h1 em,
+.intro-grid h2 em,
+.section-top h2 em,
+.feature-details h3 em,
+.gallery-heading h3 em,
+.contact-wrap h2 em {
+  font-style: italic;
+}
+.campaign-frame {
+  align-self: start;
+  height: fit-content;
+}
+@media (max-width: 900px) {
+  .hero h1 { font-size: clamp(46px, 6vw, 66px); }
+}
+@media (max-width: 640px) {
+  .hero h1 { font-size: clamp(44px, 11vw, 64px); }
+}
