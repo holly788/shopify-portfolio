@@ -28,3 +28,18 @@
   const year = document.querySelector("#year");
   if (year) year.textContent = new Date().getFullYear();
 })();
+(() => {
+  const root = document.documentElement, button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'theme-toggle';
+  const set = dark => { root.classList.toggle('dark', dark); button.textContent = dark ? 'Light mode' : 'Dark mode'; };
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  set(saved === 'dark');
+  button.onclick = () => {
+    const dark = !root.classList.contains('dark');
+    set(dark);
+    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+  };
+  document.body.appendChild(button);
+})();
