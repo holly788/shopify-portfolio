@@ -17,3 +17,5 @@
 .feature-details>.solid-link{background:#3157D5;font-size:14px;padding:17px 22px}
 .feature-details>.password-note{margin:12px 0 22px;padding:10px 14px;border:2px solid #7C9BFF;color:#fff;font-size:16px;font-weight:800}
 .password-note code{margin-left:6px;padding:2px 12px;background:#fff;color:#111827;font-size:20px;font-weight:800}
+.feature-details dt{color:#fff;font-size:12px;font-weight:800}
+.feature-details dd{color:#fff;font-size:16px;font-weight:800}
