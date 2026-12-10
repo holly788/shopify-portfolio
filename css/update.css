@@ -9,3 +9,11 @@
 .about-lead{color:#eee}
 .brand-mark path[fill="#d71920"]{fill:#3157D5}
 .brand-mark path[stroke="#d71920"]{stroke:#3157D5}
+.feature-details{display:flex;flex-direction:column;align-items:flex-start}
+.feature-details>*{order:2}
+.feature-details>.eyebrow:first-child,.feature-details>h3{order:0}
+.feature-details>.solid-link,.feature-details>.password-note{order:1}
+.feature-details>dl{align-self:stretch}
+.feature-details>.solid-link{background:#3157D5;font-size:14px;padding:17px 22px}
+.feature-details>.password-note{margin:12px 0 22px;padding:10px 14px;border:2px solid #7C9BFF;color:#fff;font-size:16px;font-weight:800}
+.password-note code{margin-left:6px;padding:2px 12px;background:#fff;color:#111827;font-size:20px;font-weight:800}
