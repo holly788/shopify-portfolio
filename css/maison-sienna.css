@@ -1,6 +1,6 @@
 /* Maison Sienna portfolio case study */
 .maison-case{background:#0a0909;border-top:1px solid #292929}
-.maison-case .section-top h2 em{color:#ed101c}
+.maison-case .section-top h2 em{color:#3157D5}
 .maison-project{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,78px);align-items:center}
 .maison-cover{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(390px,48vw,620px);overflow:hidden;padding:clamp(18px,3vw,34px);color:#fff8f3;background:radial-gradient(ellipse at 75% 42%,rgba(157,38,61,.55),transparent 38%),linear-gradient(135deg,#211719,#3a2527 58%,#6b2638);border:1px solid rgba(255,248,243,.18);text-decoration:none}
 .maison-cover:before,.maison-cover:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,248,243,.22);border-radius:50%;aspect-ratio:1}
@@ -16,13 +16,13 @@
 .maison-cover-copy strong em{color:#f0c2c6}
 .maison-cover-copy>span{margin-top:25px;padding:12px 15px;background:#fff8f3;color:#3a2527;font-size:8px;font-weight:800;letter-spacing:.14em}
 .maison-details h3{margin:0 0 15px;font:600 clamp(44px,5vw,68px)/.98 "Playfair Display",Georgia,serif}
-.maison-details h3 em{color:#ed101c}
+.maison-details h3 em{color:#3157D5}
 .maison-details>p:not(.eyebrow){max-width:440px;color:#bbb;font-size:12px;line-height:1.9}
 .maison-details dl{margin:24px 0;border-top:1px solid #292929}
 .maison-details dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #292929}
 .maison-details dt{color:#888;font-size:8px;font-weight:800;letter-spacing:.12em}
 .maison-details dd{margin:0;color:#fff;font-size:10px;font-weight:600;text-align:right}
-.maison-details .solid-link{background:#ed101c}.maison-details .solid-link:hover{background:#b51219}
+.maison-details .solid-link{background:#3157D5}.maison-details .solid-link:hover{background:#2443aa}
 .maison-capabilities{display:flex;flex-wrap:wrap;gap:9px;margin-top:27px}
 .maison-capabilities span{padding:9px 11px;border:1px solid #393033;color:#ddd;font-size:7px;font-weight:800;letter-spacing:.1em}
 .maison-note{margin-top:26px}
@@ -43,31 +43,3 @@
 .maison-details .maison-password{margin-top:14px;color:#ddd}
 .maison-password code{display:inline-block;margin-left:5px;padding:5px 10px;background:#fff8f3;color:#39251f;font-weight:800;letter-spacing:.12em}
 @media(max-width:800px){.feature-project,.maison-project{min-height:0}.feature-project .feature-image,.maison-project .maison-cover{min-height:420px}.work-section .section-top,.maison-case .section-top{min-height:0}}
-
-
-/* Reserved spaces for upcoming portfolio projects */
-.future-work-section{background:#f4eee9;color:#211719;border-top:1px solid #ded3cc}
-.future-work-section .section-top h2{color:#211719}
-.future-work-section .section-top h2 em{color:#c51e2a}
-.future-work-section .section-top>p{color:#6f625e}
-.future-project-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,54px)}
-.future-project{min-width:0}
-.future-art{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(340px,39vw,500px);overflow:hidden;padding:clamp(18px,2.5vw,30px);color:#fff}
-.future-art-one{background:radial-gradient(ellipse at 70% 35%,rgba(255,255,255,.34),transparent 28%),linear-gradient(145deg,#7d2636,#351d27 65%,#171316)}
-.future-art-two{background:radial-gradient(ellipse at 30% 65%,rgba(255,255,255,.28),transparent 30%),linear-gradient(135deg,#d7bcae,#806b63 55%,#292322)}
-.future-index{font-size:8px;letter-spacing:.17em;font-weight:800}
-.future-shape{position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.55);border-radius:50%;aspect-ratio:1}
-.future-shape-one{width:65%;right:-3%;top:16%;box-shadow:0 0 0 22px rgba(255,255,255,.035),0 0 0 44px rgba(255,255,255,.025)}
-.future-shape-two{width:60%;left:18%;top:18%;border-radius:48% 52% 42% 58%;transform:rotate(-28deg);box-shadow:inset 0 0 50px rgba(255,255,255,.12),0 0 0 26px rgba(255,255,255,.08)}
-.future-wordmark{font:500 clamp(42px,6vw,76px)/.88 "Playfair Display",Georgia,serif;letter-spacing:-.055em}
-.future-wordmark em{color:#f2c8c8}
-.future-art-two .future-wordmark em{color:#f7e7dc}
-.future-status{align-self:flex-start;padding:10px 13px;border:1px solid rgba(255,255,255,.65);font-size:8px;font-weight:800;letter-spacing:.16em}
-.future-project-copy{padding:24px 2px 0}
-.future-project-copy .eyebrow{color:#a51e2b}
-.future-project-copy h3{margin:8px 0 14px;font:600 clamp(32px,4vw,48px)/.95 "Playfair Display",Georgia,serif;letter-spacing:-.04em}
-.future-project-copy h3 em{color:#b51e2b}
-.future-project-copy>p:not(.eyebrow){max-width:470px;color:#665b57;font-size:12px;line-height:1.9}
-.future-label{display:inline-block;margin-top:10px;padding:9px 11px;border:1px solid #c9bcb4;color:#6f625e;font-size:8px;font-weight:800;letter-spacing:.12em}
-.future-footnote{margin:34px 0 0;padding-top:17px;border-top:1px solid #d9cec7;color:#776b65;font-size:10px;line-height:1.8}
-@media(max-width:760px){.future-project-grid{grid-template-columns:1fr;gap:42px}.future-art{min-height:420px}.future-project-copy h3{font-size:42px}}
