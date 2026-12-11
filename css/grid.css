@@ -23,3 +23,75 @@ html .maison-case .section-top>p{color:#c9ccd6}
 @media(max-width:800px){.feature-project{grid-template-columns:1fr}}
 @media(max-width:640px){.selected .work-grid{grid-template-columns:1fr}.work-media{aspect-ratio:2/1}}
 @media(prefers-reduced-motion:reduce){.work-card:hover{transform:none}}
+
+
+/* Four-project hero mosaic: equal visual weight across the portfolio */
+.campaign-image.campaign-mosaic{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:8px;
+  aspect-ratio:16/6.2;
+  overflow:hidden;
+  background:#111827;
+}
+.campaign-mosaic .mosaic-tile{
+  position:relative;
+  display:flex;
+  min-width:0;
+  min-height:0;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  padding:clamp(10px,1.8vw,24px);
+  text-align:center;
+  text-decoration:none;
+}
+.campaign-mosaic .mosaic-haven{background:#e9e1d5;color:#332b24}
+.campaign-mosaic .mosaic-haven img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:top center;opacity:.8;
+}
+.campaign-mosaic .mosaic-haven:after{
+  content:"";position:absolute;inset:45% 0 0;
+  background:linear-gradient(transparent,rgba(25,20,16,.76));
+}
+.campaign-mosaic .mosaic-haven>span{
+  position:absolute;z-index:1;left:10px;right:10px;bottom:12px;
+  color:#fff;font-size:clamp(9px,1.1vw,15px);font-weight:800;letter-spacing:.12em;
+}
+.campaign-mosaic .mosaic-haven small{
+  display:block;margin-top:4px;font-size:7px;letter-spacing:.16em;
+}
+.campaign-mosaic .mosaic-maison{
+  background:radial-gradient(ellipse at 75% 30%,#9d5962,transparent 42%),linear-gradient(145deg,#211719,#56303a);
+  color:#fff8f3;
+}
+.campaign-mosaic .mosaic-brand{
+  font:500 clamp(19px,3vw,42px)/.9 "Playfair Display",Georgia,serif;
+  letter-spacing:-.04em;
+}
+.campaign-mosaic .mosaic-brand em{color:#f0c2c6}
+.campaign-mosaic .mosaic-maison>small{
+  margin-top:18px;color:#f0c2c6;font-size:7px;font-weight:700;letter-spacing:.16em;
+}
+.campaign-mosaic .mosaic-upcoming{
+  background:linear-gradient(145deg,#18244a,#263b6b);
+  color:#fff;text-transform:uppercase;
+}
+.campaign-mosaic .mosaic-upcoming>span{
+  position:absolute;top:14px;left:14px;
+  font-size:10px;letter-spacing:.18em;opacity:.7;
+}
+.campaign-mosaic .mosaic-upcoming strong{
+  font-size:clamp(12px,1.6vw,22px);line-height:1.15;letter-spacing:.13em;
+}
+.campaign-mosaic .mosaic-upcoming-alt{
+  background:linear-gradient(145deg,#e9e5e0,#c8c2bd);color:#292522;
+}
+@media(max-width:640px){
+  .campaign-image.campaign-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));aspect-ratio:1/1;gap:6px}
+  .campaign-mosaic .mosaic-tile{padding:12px}
+  .campaign-mosaic .mosaic-brand{font-size:clamp(24px,8vw,38px)}
+  .campaign-mosaic .mosaic-upcoming strong{font-size:clamp(14px,4vw,19px)}
+}
