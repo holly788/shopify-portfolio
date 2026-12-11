@@ -43,3 +43,24 @@
   };
   document.body.appendChild(button);
 })();
+(() => {
+  const hero = document.querySelector('.campaign-frame');
+  if (hero) hero.innerHTML = '<div class="studio">' + [
+    ['decor', '#haven-hue', 'Home décor', 'Haven & Hue'],
+    ['fashion', '#maison-sienna', 'Fashion', 'Maison Sienna'],
+    ['next', '#work', 'Project 03', 'Coming soon'],
+    ['next', '#work', 'Project 04', 'Coming soon']
+  ].map(t => `<a class="studio-${t[0]}" href="${t[1]}"><strong>${t[2]}</strong><span>${t[3]}</span></a>`).join('') + '</div>';
+
+  const names = ['Homepage', 'Collections', 'Products', 'Product page'];
+  const haven = ['homepage', 'collections', 'featured-products', 'product-page'];
+  document.querySelectorAll('.work-card').forEach((card, i) => {
+    const media = card.querySelector('.work-media');
+    const box = document.createElement('div');
+    box.className = 'shots' + (i === 1 ? ' shots-maison' : i > 1 ? ' shots-next' : '');
+    box.innerHTML = names.map((n, k) => i === 0
+      ? `<figure><img src="images/haven-hue-${haven[k]}.png" alt="Haven & Hue ${n.toLowerCase()}"><figcaption>${n}</figcaption></figure>`
+      : `<figure><div><span>${i === 1 ? 'Screenshot to follow' : 'Coming soon'}</span></div><figcaption>${n}</figcaption></figure>`).join('');
+    media.replaceWith(box);
+  });
+})();
