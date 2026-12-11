@@ -30,3 +30,16 @@
 @media(max-width:800px){.maison-project{grid-template-columns:1fr}.maison-cover{min-height:520px}.maison-cover-orbit{width:48%;right:6%;top:20%}.maison-cover-copy{max-width:82%}}
 @media(max-width:640px){.maison-cover{min-height:440px;padding:17px}.maison-cover-top,.maison-cover-bottom{font-size:6px;letter-spacing:.1em}.maison-cover-copy{max-width:90%}.maison-cover-copy strong{font-size:clamp(42px,12vw,60px)}.maison-cover-orbit{width:53%;right:0;top:22%;opacity:.8}.maison-details h3{font-size:52px}.maison-details .solid-link{width:100%;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.maison-cover-orbit{animation:none}}
+
+
+/* Equal-weight portfolio project presentation */
+.work-section,.maison-case{padding-top:clamp(76px,9vw,120px);padding-bottom:clamp(76px,9vw,120px)}
+.work-section .section-top,.maison-case .section-top{min-height:150px;align-items:end;margin-bottom:clamp(30px,4vw,54px)}
+.feature-project,.maison-project{min-height:clamp(390px,43vw,560px);align-items:stretch}
+.feature-project .feature-image,.maison-project .maison-cover{min-height:clamp(390px,43vw,560px)}
+.feature-project .feature-details,.maison-project .maison-details{align-self:center}
+.work-section .project-note,.maison-case .project-note{margin-top:28px;min-height:92px}
+.maison-case{background:#111011}
+.maison-details .maison-password{margin-top:14px;color:#ddd}
+.maison-password code{display:inline-block;margin-left:5px;padding:5px 10px;background:#fff8f3;color:#39251f;font-weight:800;letter-spacing:.12em}
+@media(max-width:800px){.feature-project,.maison-project{min-height:0}.feature-project .feature-image,.maison-project .maison-cover{min-height:420px}.work-section .section-top,.maison-case .section-top{min-height:0}}
