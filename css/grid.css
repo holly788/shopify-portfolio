@@ -39,3 +39,4 @@ html.dark .shots{background:#0f1626}html.dark .shots figcaption{color:#c9d2ea}
 .maison-cover-orbit i{display:none}
 .campaign-frame{display:flex;flex-direction:column}.campaign-frame .studio{flex:1}
 .hero .campaign-frame{align-self:stretch;height:auto}
+.shots img{object-fit:cover;object-position:top}
