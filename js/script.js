@@ -54,7 +54,7 @@
     const shots = i === 0 ? ['haven-hue-', haven] : ['maison-sienna-', ['homepage', 'collections', 'products', 'product-page']];
     const brand = i === 0 ? 'Haven & Hue' : 'Maison Sienna';
     box.innerHTML = names.map((n, k) => {
-      const file = `images/${shots[0]}${shots[1][k]}.png`;
+      const file = `images/${shots[0]}${shots[1][k]}.webp`;
       return `<figure><img src="${file}" alt="${brand} ${n.toLowerCase()}" loading="lazy" decoding="async" fetchpriority="low" onerror="this.outerHTML='<div><span>Screenshot to follow</span></div>'"><figcaption>${n}</figcaption></figure>`;
     }).join('');
     media.replaceWith(box);
@@ -76,6 +76,6 @@
       a.appendChild(pic);
       cover.replaceWith(a);
     };
-    pic.src = 'images/maison-sienna-homepage.png';
+    pic.src = 'images/maison-sienna-homepage.webp';
   }
 })();
