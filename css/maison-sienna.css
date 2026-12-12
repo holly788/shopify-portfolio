@@ -117,3 +117,11 @@
   .campaign-mosaic .mosaic-brand,.campaign-mosaic .mosaic-tile>span:not(.mosaic-brand){font-size:clamp(18px,5vw,27px)}
   .campaign-mosaic .mosaic-tile small{font-size:7px}
 }
+
+
+/* Fix featured mosaic image stacking: keep screenshots above tile backgrounds. */
+.campaign-mosaic .mosaic-tile{isolation:isolate;position:relative;overflow:hidden}
+.campaign-mosaic .mosaic-tile>img{z-index:0;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.campaign-mosaic .mosaic-tile:after{z-index:1}
+.campaign-mosaic .mosaic-tile>span,
+.campaign-mosaic .mosaic-tile>small{position:relative;z-index:2}
