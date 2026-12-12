@@ -1,0 +1,4 @@
+.studio a{position:relative;overflow:hidden;isolation:isolate}
+.studio a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(12,16,32,.15),rgba(12,16,32,.7))}
+.studio .tile-bg{position:absolute;inset:-8px;z-index:-1;background-size:cover;filter:blur(2.5px)}
+.studio .studio-next .tile-bg{background-image:radial-gradient(circle at 20% 20%,#3157d5,transparent 55%),radial-gradient(circle at 85% 80%,#7c9bff,transparent 50%);background-color:#18244a;filter:blur(14px)}

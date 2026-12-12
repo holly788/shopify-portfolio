@@ -45,12 +45,18 @@
 })();
 (() => {
   const hero = document.querySelector('.campaign-frame');
+  const bg = { decor: 'haven-hue-homepage.png 25%', fashion: 'maison-sienna-homepage.png 75%' };
+  document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'css/hero-tiles.css' }));
   if (hero) hero.innerHTML = '<div class="studio">' + [
     ['decor', '#haven-hue', 'Home décor', 'Haven & Hue'],
     ['fashion', '#maison-sienna', 'Fashion', 'Maison Sienna'],
     ['next', '#work', 'Project 03', 'Coming soon'],
     ['next', '#work', 'Project 04', 'Coming soon']
-  ].map(t => `<a class="studio-${t[0]}" href="${t[1]}"><strong>${t[2]}</strong><span>${t[3]}</span></a>`).join('') + '</div>';
+  ].map(t => {
+    const [file, x] = (bg[t[0]] || '').split(' ');
+    const art = file ? `<i class="tile-bg" style="background-image:url(images/${file});background-position:${x} top"></i>` : '<i class="tile-bg"></i>';
+    return `<a class="studio-${t[0]}" href="${t[1]}">${art}<strong>${t[2]}</strong><span>${t[3]}</span></a>`;
+  }).join('') + '</div>';
 
   const names = ['Homepage', 'Collections', 'Products', 'Product page'];
   const haven = ['homepage', 'collections', 'featured-products', 'product-page'];
