@@ -58,9 +58,27 @@
     const media = card.querySelector('.work-media');
     const box = document.createElement('div');
     box.className = 'shots' + (i === 1 ? ' shots-maison' : i > 1 ? ' shots-next' : '');
-    box.innerHTML = names.map((n, k) => i === 0
-      ? `<figure><img src="images/haven-hue-${haven[k]}.png" alt="Haven & Hue ${n.toLowerCase()}"><figcaption>${n}</figcaption></figure>`
-      : `<figure><div><span>${i === 1 ? 'Screenshot to follow' : 'Coming soon'}</span></div><figcaption>${n}</figcaption></figure>`).join('');
+    const shots = i === 0 ? ['haven-hue-', haven] : ['maison-sienna-', ['homepage', 'collections', 'products', 'product-page']];
+    const brand = i === 0 ? 'Haven & Hue' : 'Maison Sienna';
+    box.innerHTML = names.map((n, k) => i < 2
+      ? `<figure><img src="images/${shots[0]}${shots[1][k]}.png" alt="${brand} ${n.toLowerCase()}" onerror="this.outerHTML='<div><span>Screenshot to follow</span></div>'"><figcaption>${n}</figcaption></figure>`
+      : `<figure><div><span>Coming soon</span></div><figcaption>${n}</figcaption></figure>`).join('');
     media.replaceWith(box);
   });
+
+  const cover = document.querySelector('.maison-cover');
+  if (cover) {
+    const pic = new Image();
+    pic.alt = 'Maison Sienna storefront homepage';
+    pic.style.cssText = 'display:block;width:100%;height:auto';
+    pic.onload = () => {
+      const a = document.createElement('a');
+      a.href = cover.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      a.setAttribute('aria-label', cover.getAttribute('aria-label'));
+      a.style.cssText = 'align-self:center;background:#111011;border:1px solid #292929';
+      a.appendChild(pic);
+      cover.replaceWith(a);
+    };
+    pic.src = 'images/maison-sienna-homepage.png';
+  }
 })();
