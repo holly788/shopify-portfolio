@@ -265,3 +265,10 @@ button{font:inherit}
     letter-spacing: .08em;
   }
 }
+
+/* Contact methods: WhatsApp and email */
+.contact-links{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:20px}
+.contact-link{display:inline-flex;align-items:center;gap:9px;color:#ff777b;font-size:10px;font-weight:800;letter-spacing:.09em;transition:color .2s ease}
+.contact-link:hover{color:#fff}
+.contact-link svg{display:block;width:19px;height:19px;flex:0 0 19px}
+@media(max-width:640px){.contact-links{gap:16px}.contact-link{font-size:9px}}
