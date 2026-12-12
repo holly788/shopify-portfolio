@@ -44,31 +44,19 @@
   document.body.appendChild(button);
 })();
 (() => {
-  const hero = document.querySelector('.campaign-frame');
-  const bg = { decor: 'haven-hue-homepage.png 25%', fashion: 'maison-sienna-homepage.png 75%' };
-  document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'css/hero-tiles.css' }));
-  if (hero) hero.innerHTML = '<div class="studio">' + [
-    ['decor', '#haven-hue', 'Home décor', 'Haven & Hue'],
-    ['fashion', '#maison-sienna', 'Fashion', 'Maison Sienna'],
-    ['next', '#work', 'Project 03', 'Coming soon'],
-    ['next', '#work', 'Project 04', 'Coming soon']
-  ].map(t => {
-    const [file, x] = (bg[t[0]] || '').split(' ');
-    const art = file ? `<i class="tile-bg" style="background-image:url(images/${file});background-position:${x} top"></i>` : '<i class="tile-bg"></i>';
-    return `<a class="studio-${t[0]}" href="${t[1]}">${art}<strong>${t[2]}</strong><span>${t[3]}</span></a>`;
-  }).join('') + '</div>';
-
   const names = ['Homepage', 'Collections', 'Products', 'Product page'];
   const haven = ['homepage', 'collections', 'featured-products', 'product-page'];
   document.querySelectorAll('.work-card').forEach((card, i) => {
     const media = card.querySelector('.work-media');
+    if (!media || i > 1) return;
     const box = document.createElement('div');
-    box.className = 'shots' + (i === 1 ? ' shots-maison' : i > 1 ? ' shots-next' : '');
+    box.className = 'shots' + (i === 1 ? ' shots-maison' : '');
     const shots = i === 0 ? ['haven-hue-', haven] : ['maison-sienna-', ['homepage', 'collections', 'products', 'product-page']];
     const brand = i === 0 ? 'Haven & Hue' : 'Maison Sienna';
-    box.innerHTML = names.map((n, k) => i < 2
-      ? `<figure><img src="images/${shots[0]}${shots[1][k]}.png" alt="${brand} ${n.toLowerCase()}" onerror="this.outerHTML='<div><span>Screenshot to follow</span></div>'"><figcaption>${n}</figcaption></figure>`
-      : `<figure><div><span>Coming soon</span></div><figcaption>${n}</figcaption></figure>`).join('');
+    box.innerHTML = names.map((n, k) => {
+      const file = `images/${shots[0]}${shots[1][k]}.png`;
+      return `<figure><img src="${file}" alt="${brand} ${n.toLowerCase()}" loading="lazy" decoding="async" fetchpriority="low" onerror="this.outerHTML='<div><span>Screenshot to follow</span></div>'"><figcaption>${n}</figcaption></figure>`;
+    }).join('');
     media.replaceWith(box);
   });
 
@@ -76,6 +64,9 @@
   if (cover) {
     const pic = new Image();
     pic.alt = 'Maison Sienna storefront homepage';
+    pic.loading = 'lazy';
+    pic.decoding = 'async';
+    pic.fetchPriority = 'low';
     pic.style.cssText = 'display:block;width:100%;height:auto';
     pic.onload = () => {
       const a = document.createElement('a');
