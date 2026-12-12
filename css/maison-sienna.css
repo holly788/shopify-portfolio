@@ -43,3 +43,9 @@
 .maison-details .maison-password{margin-top:14px;color:#ddd}
 .maison-password code{display:inline-block;margin-left:5px;padding:5px 10px;background:#fff8f3;color:#39251f;font-weight:800;letter-spacing:.12em}
 @media(max-width:800px){.feature-project,.maison-project{min-height:0}.feature-project .feature-image,.maison-project .maison-cover{min-height:420px}.work-section .section-top,.maison-case .section-top{min-height:0}}
+
+
+/* Display the uploaded Maison Sienna screenshots without cropping. */
+.maison-cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:0;background:#111}
+.maison-cover-top,.maison-cover-bottom,.maison-cover-copy,.maison-cover-orbit{position:relative;z-index:1}
+.maison-cover:before{z-index:0;background:linear-gradient(90deg,rgba(10,9,9,.72),rgba(10,9,9,.08))}
