@@ -1,20 +1,20 @@
 /* Maison Sienna portfolio case study */
-.maison-case{background:#080808;border-top:1px solid #292929}
+.maison-case{background:#0a0909;border-top:1px solid #292929}
 .maison-case .section-top h2 em{color:#3157D5}
 .maison-project{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,78px);align-items:center}
-.maison-cover{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(390px,48vw,620px);overflow:hidden;padding:clamp(18px,3vw,34px);color:#FFFFFF;background:radial-gradient(ellipse at 75% 42%,rgba(157,38,61,.55),transparent 38%),linear-gradient(135deg,#111827,#111827 58%,#172B55);border:1px solid rgba(255,248,243,.18);text-decoration:none}
+.maison-cover{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(390px,48vw,620px);overflow:hidden;padding:clamp(18px,3vw,34px);color:#fff8f3;background:radial-gradient(ellipse at 75% 42%,rgba(157,38,61,.55),transparent 38%),linear-gradient(135deg,#211719,#3a2527 58%,#6b2638);border:1px solid rgba(255,248,243,.18);text-decoration:none}
 .maison-cover:before,.maison-cover:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,248,243,.22);border-radius:50%;aspect-ratio:1}
 .maison-cover:before{width:72%;right:-10%;top:10%}.maison-cover:after{width:48%;right:2%;top:22%;border-style:dashed;opacity:.55}
 .maison-cover-top,.maison-cover-bottom{display:flex;justify-content:space-between;gap:15px;font-size:8px;letter-spacing:.17em}
 .maison-cover-orbit{position:absolute;width:42%;aspect-ratio:1;right:8%;top:24%;border:1px solid rgba(255,248,243,.35);border-radius:50%;animation:maison-turn 48s linear infinite}
-.maison-cover-orbit i{position:absolute;width:17%;aspect-ratio:3/4;background:linear-gradient(145deg,#EAF0FF,#8EA8FF 55%,#172033);border:2px solid #FFFFFF;box-shadow:0 8px 20px #111827}
+.maison-cover-orbit i{position:absolute;width:17%;aspect-ratio:3/4;background:linear-gradient(145deg,#f2d8d0,#9d5962 55%,#2b1b1f);border:2px solid #fff8f3;box-shadow:0 8px 20px #170d10}
 .maison-cover-orbit i:nth-child(1){top:-7%;left:42%}.maison-cover-orbit i:nth-child(2){right:-6%;top:42%;transform:rotate(18deg)}.maison-cover-orbit i:nth-child(3){bottom:-7%;left:42%;transform:rotate(-9deg)}.maison-cover-orbit i:nth-child(4){left:-6%;top:42%;transform:rotate(-18deg)}
 .maison-cover-orbit b{position:absolute;inset:34%;display:grid;place-items:center;border:1px solid rgba(255,248,243,.3);border-radius:50%;font:italic 34px Georgia,serif}
 .maison-cover-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;max-width:72%;margin:auto 0}
-.maison-cover-copy small{margin-bottom:18px;color:#DCE4FF;font-size:8px;letter-spacing:.18em}
+.maison-cover-copy small{margin-bottom:18px;color:#f0c2c6;font-size:8px;letter-spacing:.18em}
 .maison-cover-copy strong{font:400 clamp(38px,5.3vw,72px)/.98 "Playfair Display",Georgia,serif;letter-spacing:-.04em}
-.maison-cover-copy strong em{color:#DCE4FF}
-.maison-cover-copy>span{margin-top:25px;padding:12px 15px;background:#FFFFFF;color:#111827;font-size:8px;font-weight:800;letter-spacing:.14em}
+.maison-cover-copy strong em{color:#f0c2c6}
+.maison-cover-copy>span{margin-top:25px;padding:12px 15px;background:#fff8f3;color:#3a2527;font-size:8px;font-weight:800;letter-spacing:.14em}
 .maison-details h3{margin:0 0 15px;font:600 clamp(44px,5vw,68px)/.98 "Playfair Display",Georgia,serif}
 .maison-details h3 em{color:#3157D5}
 .maison-details>p:not(.eyebrow){max-width:440px;color:#bbb;font-size:12px;line-height:1.9}
@@ -22,9 +22,9 @@
 .maison-details dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #292929}
 .maison-details dt{color:#888;font-size:8px;font-weight:800;letter-spacing:.12em}
 .maison-details dd{margin:0;color:#fff;font-size:10px;font-weight:600;text-align:right}
-.maison-details .solid-link{background:#3157D5}.maison-details .solid-link:hover{background:#2443AA}
+.maison-details .solid-link{background:#3157D5}.maison-details .solid-link:hover{background:#2443aa}
 .maison-capabilities{display:flex;flex-wrap:wrap;gap:9px;margin-top:27px}
-.maison-capabilities span{padding:9px 11px;border:1px solid #172033;color:#ddd;font-size:7px;font-weight:800;letter-spacing:.1em}
+.maison-capabilities span{padding:9px 11px;border:1px solid #393033;color:#ddd;font-size:7px;font-weight:800;letter-spacing:.1em}
 .maison-note{margin-top:26px}
 @keyframes maison-turn{to{transform:rotate(360deg)}}
 @media(max-width:800px){.maison-project{grid-template-columns:1fr}.maison-cover{min-height:520px}.maison-cover-orbit{width:48%;right:6%;top:20%}.maison-cover-copy{max-width:82%}}
@@ -39,9 +39,9 @@
 .feature-project .feature-image,.maison-project .maison-cover{min-height:clamp(390px,43vw,560px)}
 .feature-project .feature-details,.maison-project .maison-details{align-self:center}
 .work-section .project-note,.maison-case .project-note{margin-top:28px;min-height:92px}
-.maison-case{background:#080808}
+.maison-case{background:#111011}
 .maison-details .maison-password{margin-top:14px;color:#ddd}
-.maison-password code{display:inline-block;margin-left:5px;padding:5px 10px;background:#FFFFFF;color:#111827;font-weight:800;letter-spacing:.12em}
+.maison-password code{display:inline-block;margin-left:5px;padding:5px 10px;background:#fff8f3;color:#39251f;font-weight:800;letter-spacing:.12em}
 @media(max-width:800px){.feature-project,.maison-project{min-height:0}.feature-project .feature-image,.maison-project .maison-cover{min-height:420px}.work-section .section-top,.maison-case .section-top{min-height:0}}
 
 
@@ -73,7 +73,7 @@
   color:#fff;
   text-decoration:none;
   isolation:isolate;
-  background:#111827;
+  background:#18244a;
 }
 .campaign-mosaic .mosaic-tile>img{
   position:absolute;
@@ -92,8 +92,8 @@
   background:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%);
 }
 .campaign-mosaic .mosaic-haven,
-.campaign-mosaic .mosaic-maison{background:#111827}
-.campaign-mosaic .mosaic-upcoming{background:#111827;border:1px solid #8EA8FF}
+.campaign-mosaic .mosaic-maison{background:#211b20}
+.campaign-mosaic .mosaic-upcoming{background:#18244a;border:1px solid #7c9bff}
 .campaign-mosaic .mosaic-brand{
   font:600 clamp(22px,3vw,38px)/.98 "Playfair Display",Georgia,serif;
   letter-spacing:-.025em;
@@ -129,13 +129,13 @@
 
 /* Guaranteed visible screenshot backgrounds for the featured project tiles. */
 .campaign-mosaic .mosaic-haven{
-  background-color:#111827!important;
+  background-color:#211b20!important;
   background-image:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%),url("../images/haven-hue-homepage.webp")!important;
   background-position:center!important;
   background-size:cover!important;
 }
 .campaign-mosaic .mosaic-maison{
-  background-color:#111827!important;
+  background-color:#211b20!important;
   background-image:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%),url("../images/maison-sienna-homepage.webp")!important;
   background-position:center!important;
   background-size:cover!important;
@@ -166,14 +166,14 @@
   padding:clamp(16px,2.3vw,28px)!important;
   border:1px solid rgba(23,32,51,.12)!important;
   border-radius:2px!important;
-  background:#111827!important;
+  background:#18233e!important;
   color:#fff!important;
   transition:border-color .25s ease,transform .25s ease!important;
 }
 .campaign-mosaic .mosaic-haven,
 .campaign-mosaic .mosaic-maison{
   background-image:none!important;
-  background-color:#111827!important;
+  background-color:#18233e!important;
 }
 .campaign-mosaic .mosaic-tile>img{
   display:block!important;
@@ -220,7 +220,7 @@
 .campaign-mosaic .mosaic-upcoming{
   justify-content:center!important;
   gap:15px!important;
-  background:linear-gradient(135deg,#111827,#172B55)!important;
+  background:linear-gradient(135deg,#17233f,#202f56)!important;
   border:1px solid rgba(49,87,213,.48)!important;
 }
 .campaign-mosaic .mosaic-upcoming:before{
@@ -238,7 +238,7 @@
   place-items:center;
   border:1px solid rgba(255,255,255,.55);
   border-radius:50%;
-  color:#EAF0FF!important;
+  color:#dce4ff!important;
   font-size:10px!important;
   letter-spacing:.12em;
 }
@@ -250,7 +250,7 @@
 .campaign-mosaic .mosaic-tile:hover{border-color:#3157D5!important}
 .campaign-mosaic .mosaic-haven:hover>img,
 .campaign-mosaic .mosaic-maison:hover>img{transform:scale(1.045)!important}
-.campaign-mosaic .mosaic-upcoming-alt{background:linear-gradient(135deg,#172B55,#172B55)!important;border-color:rgba(215,25,32,.42)!important}
+.campaign-mosaic .mosaic-upcoming-alt{background:linear-gradient(135deg,#352334,#563044)!important;border-color:rgba(215,25,32,.42)!important}
 @media(max-width:640px){
   .campaign-image.campaign-mosaic{grid-template-rows:repeat(2,minmax(150px,1fr))!important;gap:8px!important}
   .campaign-mosaic .mosaic-tile{min-height:150px!important;padding:13px!important}
