@@ -258,3 +258,21 @@
   .campaign-mosaic .mosaic-tile small{font-size:7px!important}
   .campaign-mosaic .mosaic-upcoming:before{inset:8px}
 }
+
+
+/* Keep the Haven & Hue case-study preview at its image's natural height.
+   The previous shared minimum-height made the frame taller than the screenshot. */
+.feature-project{
+  min-height:0;
+  align-items:start;
+}
+.feature-project .feature-image{
+  min-height:0;
+  align-self:start;
+}
+.feature-project .feature-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+}
