@@ -1,0 +1,122 @@
+/* ENIOLA — readability and layout refinement */
+:root{
+  --readable-body:16px;
+  --readable-muted:#c4c4c4;
+}
+body{font-size:16px;line-height:1.7}
+.container{width:min(1360px,calc(100% - 88px))}
+.announcement{font-size:10px;letter-spacing:.14em;padding:9px 16px}
+.header-main{height:96px}
+.header-note{font-size:10px;line-height:1.6}
+.brand-name{font-size:32px}
+.brand-sub{font-size:8px}
+.header-contact{font-size:10px;padding:13px 18px}
+.category-nav{min-height:50px;gap:clamp(24px,4vw,64px)}
+.category-nav a{font-size:10px;letter-spacing:.12em}
+.eyebrow{font-size:11px;letter-spacing:.14em;margin-bottom:18px}
+.hero-heading{min-height:470px;padding:clamp(34px,4.5vw,68px)}
+.hero h1{font-size:clamp(58px,6.1vw,88px);line-height:.98}
+.hero-description{max-width:440px;font-size:16px;line-height:1.75}
+.solid-link,.contact-button{font-size:10px;min-height:48px}
+.campaign-top,.campaign-caption{font-size:10px;letter-spacing:.12em}
+.hero-bottom{font-size:9px;letter-spacing:.12em;padding:13px 0}
+.brand-intro{padding:68px 0}
+.intro-grid{gap:clamp(28px,4vw,58px)}
+.intro-grid h2{font-size:clamp(38px,4.4vw,62px)}
+.intro-copy{font-size:15px;line-height:1.8}
+.section{padding:88px 0}
+.section-top{margin-bottom:46px}
+.section-top h2{font-size:clamp(48px,5.8vw,78px)}
+.section-top>p{max-width:390px;font-size:15px;line-height:1.8}
+.work-body{padding:clamp(22px,2.5vw,32px)}
+.work-body .work-status{font-size:14px}
+.work-body h3{font-size:clamp(28px,2.7vw,38px)}
+.work-body p{font-size:16px;line-height:1.7}
+.work-actions{gap:18px;padding-top:22px;font-size:15px}
+.work-actions a{min-height:48px}
+.work-body .work-pass{font-size:14px}
+.feature-details>p:not(.eyebrow),.maison-details>p:not(.eyebrow){font-size:16px;line-height:1.8}
+.feature-details dt,.maison-details dt{font-size:10px}
+.feature-details dd,.maison-details dd{font-size:14px}
+.password-note{font-size:13px}
+.project-note{padding:24px;gap:28px}
+.project-note strong{font-size:11px}
+.project-note p{font-size:14px;line-height:1.8}
+.lookbook-card figcaption,.shots figcaption{font-size:11px;letter-spacing:.1em}
+.service-card{min-height:315px;padding:25px 22px}
+.service-card>span{font-size:11px}
+.service-icon{font-size:21px}
+.service-card h3{font-size:clamp(25px,2.2vw,31px);min-height:66px}
+.service-card p{font-size:14px;line-height:1.75;min-height:82px}
+.service-card>a{font-size:10px;padding-top:14px}
+.scope-note{font-size:13px;line-height:1.8}
+.about-image{min-height:450px}
+.about-image p{font-size:10px}
+.about-copy h2{font-size:clamp(64px,6.5vw,92px)}
+.about-lead{font-size:22px;line-height:1.5}
+.about-copy>p:not(.eyebrow):not(.about-lead){font-size:15px;line-height:1.85}
+.skills{gap:10px}
+.skills span{font-size:10px;padding:10px 12px}
+.contact-section{padding:96px 0 78px}
+.contact-bottom p{font-size:16px;line-height:1.8}
+.contact-email{font-size:16px}
+.footer-top p,.footer-top>a:last-child,.footer-bottom{font-size:10px;letter-spacing:.1em}
+.footer-bottom{margin-top:26px;padding-top:16px}
+@media(max-width:900px){
+ .container{width:calc(100% - 52px)}
+ .hero-heading{min-height:400px;padding:30px}
+ .hero h1{font-size:clamp(48px,6.5vw,70px)}
+ .intro-grid{gap:25px}
+ .service-card{min-height:300px}
+}
+@media(max-width:640px){
+ .container{width:calc(100% - 34px)}
+ .announcement{font-size:8px;letter-spacing:.09em;min-height:34px}
+ .header-main{height:74px}
+ .brand-name{font-size:29px}
+ .brand-sub{font-size:7px}
+ .category-nav{top:73px}
+ .category-nav a{font-size:11px;padding:15px 2px}
+ .hero{padding-top:12px}
+ .hero-heading{min-height:340px;padding:27px 23px}
+ .hero h1{font-size:clamp(47px,11.5vw,68px)}
+ .hero-description{font-size:15px;line-height:1.7}
+ .campaign-top,.campaign-caption{font-size:8px;letter-spacing:.08em}
+ .hero-bottom{font-size:7px;letter-spacing:.06em;gap:8px}
+ .brand-intro{padding:48px 0}
+ .intro-grid h2{font-size:clamp(34px,9vw,43px)}
+ .intro-copy{font-size:15px}
+ .section{padding:60px 0}
+ .section-top{margin-bottom:28px}
+ .section-top h2{font-size:clamp(42px,11vw,54px)}
+ .section-top>p{font-size:14px;line-height:1.75}
+ .work-body{padding:20px}
+ .work-body h3{font-size:30px}
+ .work-body p{font-size:15px}
+ .work-body .work-status,.work-body .work-pass{font-size:13px}
+ .work-actions{font-size:14px;gap:14px}
+ .feature-details h3{font-size:52px}
+ .feature-details>p:not(.eyebrow),.maison-details>p:not(.eyebrow){font-size:15px}
+ .feature-details dt,.maison-details dt{font-size:9px}
+ .feature-details dd,.maison-details dd{font-size:13px}
+ .project-note{padding:17px;gap:8px}
+ .project-note strong{font-size:10px}
+ .project-note p{font-size:13px;line-height:1.75}
+ .service-card{min-height:285px;padding:17px 13px}
+ .service-card>span{font-size:10px}
+ .service-card h3{font-size:21px;min-height:54px}
+ .service-card p{font-size:12px;line-height:1.65;min-height:92px}
+ .service-card>a{font-size:8px;letter-spacing:.08em}
+ .scope-note{font-size:12px}
+ .about-image{min-height:270px}
+ .about-image p{font-size:9px}
+ .about-copy h2{font-size:66px}
+ .about-lead{font-size:19px}
+ .about-copy>p:not(.eyebrow):not(.about-lead){font-size:14px}
+ .skills span{font-size:9px}
+ .contact-section{padding:65px 0 55px}
+ .contact-wrap h2{font-size:clamp(47px,11.5vw,70px)}
+ .contact-bottom p{font-size:15px}
+ .contact-email{font-size:15px}
+ .footer-top p,.footer-top>a:last-child,.footer-bottom{font-size:8px}
+}
