@@ -267,8 +267,9 @@ button{font:inherit}
 }
 
 /* Contact methods: WhatsApp and email */
-.contact-links{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:20px}
-.contact-link{display:inline-flex;align-items:center;gap:9px;color:#ff777b;font-size:10px;font-weight:800;letter-spacing:.09em;transition:color .2s ease}
-.contact-link:hover,.contact-link:focus-visible{color:#ed101c}
-.contact-link svg{display:block;width:19px;height:19px;flex:0 0 19px}
-@media(max-width:640px){.contact-links{gap:16px}.contact-link{font-size:9px}}
+.contact-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:20px}
+.contact-link{display:inline-flex;align-items:center;gap:9px;padding:9px 11px;border:1px solid transparent;border-radius:3px;background:transparent;color:#ff777b !important;font-size:10px;font-weight:800;letter-spacing:.09em;line-height:1.4;opacity:1;cursor:pointer;transition:color .2s ease,background-color .2s ease,border-color .2s ease}
+.contact-link:hover,.contact-link:focus-visible{background:#ed101c !important;border-color:#ed101c;color:#fff !important;opacity:1;text-decoration:none}
+.contact-link:active{background:#b51219 !important;border-color:#b51219;color:#fff !important}
+.contact-link svg{display:block;width:19px;height:19px;flex:0 0 19px;color:currentColor}
+@media(max-width:640px){.contact-links{gap:10px}.contact-link{font-size:9px}}
