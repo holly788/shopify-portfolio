@@ -130,13 +130,13 @@
 /* Guaranteed visible screenshot backgrounds for the featured project tiles. */
 .campaign-mosaic .mosaic-haven{
   background-color:#211b20!important;
-  background-image:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%),url("../images/haven-hue-homepage.png")!important;
+  background-image:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%),url("../images/haven-hue-homepage.webp")!important;
   background-position:center!important;
   background-size:cover!important;
 }
 .campaign-mosaic .mosaic-maison{
   background-color:#211b20!important;
-  background-image:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%),url("../images/maison-sienna-homepage.png")!important;
+  background-image:linear-gradient(0deg,rgba(0,0,0,.62),rgba(0,0,0,.06) 75%),url("../images/maison-sienna-homepage.webp")!important;
   background-position:center!important;
   background-size:cover!important;
 }
