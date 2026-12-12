@@ -33,7 +33,7 @@ button{font:inherit}
 .eyebrow span{margin-left:8px;opacity:.7}
 .hero-heading .eyebrow{color:#EAF0FF}
 .hero h1{margin:0 0 22px;font-family:var(--display);font-size:clamp(58px,7vw,100px);font-weight:700;line-height:.94;letter-spacing:-.025em}
-.hero h1 em{color:#ed101c;font-style:normal}
+.hero h1 em{color:#3157D5;font-style:normal}
 .hero-description{max-width:360px;margin:0 0 25px;color:#fff;font-size:12px;line-height:1.9}
 .solid-link{display:inline-flex;align-items:center;gap:25px;padding:14px 17px;background:#111;color:#fff;font-size:8px;font-weight:800;letter-spacing:.13em;transition:background .18s}
 .solid-link:hover{background:#333}
@@ -269,7 +269,7 @@ button{font:inherit}
 /* Contact methods: WhatsApp and email */
 .contact-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:20px}
 .contact-link{display:inline-flex;align-items:center;gap:9px;padding:9px 11px;border:1px solid transparent;border-radius:3px;background:transparent;color:#8EA8FF !important;font-size:10px;font-weight:800;letter-spacing:.09em;line-height:1.4;opacity:1;cursor:pointer;transition:color .2s ease,background-color .2s ease,border-color .2s ease}
-.contact-link:hover,.contact-link:focus-visible{background:#ed101c !important;border-color:#ed101c;color:#fff !important;opacity:1;text-decoration:none}
-.contact-link:active{background:#b51219 !important;border-color:#b51219;color:#fff !important}
+.contact-link:hover,.contact-link:focus-visible{background:#3157D5 !important;border-color:#3157D5;color:#fff !important;opacity:1;text-decoration:none}
+.contact-link:active{background:#2443AA !important;border-color:#2443AA;color:#fff !important}
 .contact-link svg{display:block;width:19px;height:19px;flex:0 0 19px;color:currentColor}
 @media(max-width:640px){.contact-links{gap:10px}.contact-link{font-size:9px}}
