@@ -1,21 +1,21 @@
-:root{--red:#3157D5;--red-dark:#3157D5;--ink:#111827;--soft:#111827;--paper:#111827}
+:root{--red:#ed101c;--red-dark:#ed101c;--ink:#111827;--soft:#111827;--paper:#111827}
 ::selection{color:#111827}
 .skip-link,.site-header,.category-nav,.hero-heading,.solid-link,.campaign-frame,.campaign-image,.brand-intro,.services-section,.about-image,.contact-section,.site-footer{background:#111827}
 .feature-image{background:#172033}
 @media(max-width:640px){.menu-toggle i,.category-nav{background:#111827}}
-.brand-sub,.footer-brand .brand-sub,.hero h1 em,.contact-wrap h2 em,h1 em,h2 em,h3 em,.contact-email,.footer-bottom a{color:#7C9BFF!important}
-.feature-details h3 em{color:#3157D5!important}
+.brand-sub,.footer-brand .brand-sub,.hero h1 em,.contact-wrap h2 em,h1 em,h2 em,h3 em,.contact-email,.footer-bottom a{color:#ed101c!important}
+.feature-details h3 em{color:#ed101c!important}
 .header-contact span{color:#fff}
 .about-lead{color:#eee}
-.brand-mark path[fill="#d71920"]{fill:#3157D5}
-.brand-mark path[stroke="#d71920"]{stroke:#3157D5}
+.brand-mark path[fill="#d71920"]{fill:#ed101c}
+.brand-mark path[stroke="#d71920"]{stroke:#ed101c}
 .feature-details{display:flex;flex-direction:column;align-items:flex-start}
 .feature-details>*{order:2}
 .feature-details>.eyebrow:first-child,.feature-details>h3{order:0}
 .feature-details>.solid-link,.feature-details>.password-note{order:1}
 .feature-details>dl{align-self:stretch}
-.feature-details>.solid-link{background:#3157D5;font-size:14px;padding:17px 22px}
-.feature-details>.password-note{margin:12px 0 22px;padding:10px 14px;border:2px solid #7C9BFF;color:#fff;font-size:16px;font-weight:800}
+.feature-details>.solid-link{background:#ed101c;font-size:14px;padding:17px 22px}
+.feature-details>.password-note{margin:12px 0 22px;padding:10px 14px;border:2px solid #ed101c;color:#fff;font-size:16px;font-weight:800}
 .password-note code{margin-left:6px;padding:2px 12px;background:#fff;color:#111827;font-size:20px;font-weight:800}
 .feature-details dt{color:#fff;font-size:12px;font-weight:800}
 .feature-details dd{color:#fff;font-size:16px;font-weight:800}
@@ -45,10 +45,10 @@ html:not(.dark) .site-header,html:not(.dark) .category-nav,html:not(.dark) .hero
 html:not(.dark) .brand-intro,html:not(.dark) .about-image,html:not(.dark) .feature-image,html:not(.dark) .project-note{background:#F6F7F9;border-color:#E1E5EB}
 html:not(.dark) .brand-name,html:not(.dark) .footer-brand,html:not(.dark) .category-nav a,html:not(.dark) .campaign-top,html:not(.dark) .campaign-caption,html:not(.dark) .campaign-caption span,html:not(.dark) .campaign-caption strong,html:not(.dark) .campaign-caption a,html:not(.dark) .lookbook-card figcaption,html:not(.dark) .feature-details dt,html:not(.dark) .feature-details dd,html:not(.dark) .feature-details>.password-note,html:not(.dark) .service-card>a,html:not(.dark) .skills span,html:not(.dark) .about-lead,html:not(.dark) .about-copy .about-lead,html:not(.dark) .hero-description,html:not(.dark) .footer-brand .brand-name{color:#172033!important}
 html:not(.dark) .eyebrow,html:not(.dark) .hero-heading .eyebrow,html:not(.dark) .header-note,html:not(.dark) .hero-bottom,html:not(.dark) .intro-copy,html:not(.dark) .section-top>p,html:not(.dark) .feature-details>p:not(.password-note),html:not(.dark) .project-note p,html:not(.dark) .service-card>span,html:not(.dark) .service-card p,html:not(.dark) .scope-note,html:not(.dark) .about-image p,html:not(.dark) .about-copy>p:not(.about-lead),html:not(.dark) .contact-bottom p,html:not(.dark) .footer-top p,html:not(.dark) .footer-top>a:last-child,html:not(.dark) .footer-bottom{color:#4b5568}
-html:not(.dark) h1 em,html:not(.dark) h2 em,html:not(.dark) h3 em,html:not(.dark) .eyebrow span,html:not(.dark) .brand-sub,html:not(.dark) .footer-brand .brand-sub,html:not(.dark) .contact-email,html:not(.dark) .footer-bottom a{color:#3157D5!important}
-html:not(.dark) .hero-heading .solid-link,html:not(.dark) .feature-details>.solid-link{background:#3157D5;color:#fff}
+html:not(.dark) h1 em,html:not(.dark) h2 em,html:not(.dark) h3 em,html:not(.dark) .eyebrow span,html:not(.dark) .brand-sub,html:not(.dark) .footer-brand .brand-sub,html:not(.dark) .contact-email,html:not(.dark) .footer-bottom a{color:#ed101c!important}
+html:not(.dark) .hero-heading .solid-link,html:not(.dark) .feature-details>.solid-link{background:#ed101c;color:#fff}
 html:not(.dark) .password-note code{background:#EAF0FF}
-.theme-toggle{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;min-height:44px;padding:0 16px;border:1px solid #fff;border-radius:22px;background:#3157D5;color:#fff;font-weight:800;cursor:pointer}
+.theme-toggle{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;min-height:44px;padding:0 16px;border:1px solid #fff;border-radius:22px;background:#ed101c;color:#fff;font-weight:800;cursor:pointer}
 
 
 /* Refined, more visible navigation bar */
