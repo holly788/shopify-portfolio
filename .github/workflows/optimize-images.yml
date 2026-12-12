@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "images/*.png"
+      - "images/README.txt"
   workflow_dispatch:
 
 permissions:
