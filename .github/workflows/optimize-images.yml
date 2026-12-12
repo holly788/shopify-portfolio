@@ -1,0 +1,57 @@
+name: Optimize portfolio images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "images/*.png"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Convert PNG screenshots to responsive WebP assets
+        run: |
+          python -m pip install Pillow
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          for path in Path("images").glob("*.png"):
+              image = Image.open(path).convert("RGB")
+              image.thumbnail((1800, 1800), Image.Resampling.LANCZOS)
+              image.save(path.with_suffix(".webp"), "WEBP", quality=78, method=6)
+              print(f"{path} -> {path.with_suffix('.webp')} ({path.stat().st_size} bytes source)")
+          PY
+      - name: Point site to optimized images
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          for pattern in ("*.html", "*.css"):
+              for path in Path(".").rglob(pattern):
+                  if ".git" in path.parts:
+                      continue
+                  text = path.read_text(encoding="utf-8")
+                  updated = text.replace(".png", ".webp")
+                  if updated != text:
+                      path.write_text(updated, encoding="utf-8")
+                      print("Updated", path)
+          PY
+      - name: Commit optimized assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/*.webp '*.html' css/*.css
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Optimize portfolio images for faster loading"
+            git push
+          fi
