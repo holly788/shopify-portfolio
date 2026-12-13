@@ -98,3 +98,39 @@ html:not(.dark) .password-note code{background:#EAF0FF}
   .category-nav a::after{bottom:7px;right:100%}
   .category-nav a:hover::after,.category-nav a:focus-visible::after{right:0}
 }
+
+/* Navigation tabs: separate each link from the bar background in both themes */
+.category-nav a{
+  padding:0 15px;
+  border:1px solid #34415a;
+  border-radius:6px;
+  background:#1b263a;
+  color:#f8fafc!important;
+  text-decoration:none;
+}
+.category-nav a:hover,
+.category-nav a:focus-visible{
+  background:#3157D5;
+  border-color:#3157D5;
+  color:#fff!important;
+}
+.category-nav a::after{display:none}
+html:not(.dark) .category-nav a{
+  background:#eef2f8;
+  border-color:#d5ddeb;
+  color:#172033!important;
+}
+html:not(.dark) .category-nav a:hover,
+html:not(.dark) .category-nav a:focus-visible{
+  background:#3157D5;
+  border-color:#3157D5;
+  color:#fff!important;
+}
+@media(max-width:640px){
+  .category-nav a{
+    justify-content:center;
+    width:100%;
+    min-height:46px;
+    padding:0 14px;
+  }
+}
