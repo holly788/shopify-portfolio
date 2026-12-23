@@ -290,3 +290,48 @@ body{background:var(--paper);color:var(--ink)}
 .contact-email{color:#ff777b}
 .menu-toggle{border-color:#ccc;background:#fff}
 @media(max-width:640px){.category-nav{background:#faf9f8;box-shadow:0 12px 18px rgba(0,0,0,.06)}.category-nav a{color:#222;border-color:var(--line)}.hero-heading{min-height:300px}.campaign-image img{object-fit:contain}}
+
+
+/* About section: give the longer personal introduction room to breathe */
+.about-copy h2 {
+  max-width: 680px;
+  margin-bottom: 26px;
+  font-size: clamp(54px, 6.2vw, 82px);
+  line-height: .98;
+}
+.about-copy .about-lead {
+  max-width: 590px;
+  margin: 0 0 18px;
+  color: #292929;
+  font-size: clamp(17px, 1.65vw, 21px);
+  font-weight: 700;
+  line-height: 1.55;
+}
+.about-story {
+  max-width: 620px;
+}
+.about-story p {
+  margin: 0 0 15px;
+  color: #5d5d5d;
+  font-size: 12px;
+  line-height: 1.95;
+}
+.about-story p:last-child {
+  margin-bottom: 0;
+}
+.about-copy .skills {
+  margin-top: 25px;
+}
+@media (max-width: 640px) {
+  .about-copy h2 {
+    margin-bottom: 20px;
+    font-size: clamp(51px, 12vw, 68px);
+  }
+  .about-copy .about-lead {
+    font-size: 17px;
+  }
+  .about-story p {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+}
