@@ -243,3 +243,50 @@ button{font:inherit}
 .campaign-caption {
   letter-spacing: .14em;
 }
+
+/* Portfolio refinement: clean luxury, light surfaces and red accents */
+:root{--red:#d71920;--red-dark:#a90f16;--ink:#151515;--muted:#666;--line:#e6e3e3;--soft:#f4f2f2;--paper:#faf9f8;--sans:"DM Sans",Arial,sans-serif;--display:"DM Sans",Arial,sans-serif}
+body{background:var(--paper);color:var(--ink)}
+.site-header{background:rgba(250,249,248,.97);border-bottom-color:var(--line)}
+.brand-name{color:var(--ink)}
+.header-note,.eyebrow,.section-top>p,.intro-copy{color:#686868}
+.category-nav{background:#faf9f8;border-top-color:var(--line)}
+.category-nav a{color:#292929}
+.category-nav a:hover{color:var(--red)}
+.hero-heading{background:#f0eeee;color:var(--ink);border-color:#e3dfdf}
+.hero-heading .eyebrow{color:#555}
+.hero-description{color:#555}
+.hero h1,.intro-grid h2,.section-top h2,.feature-details h3,.gallery-heading h3,.service-card h3,.about-copy h2,.contact-wrap h2{font-family:var(--sans)!important;font-weight:800;letter-spacing:-.065em}
+.hero h1 em,.intro-grid h2 em,.section-top h2 em,.feature-details h3 em,.gallery-heading h3 em,.contact-wrap h2 em{color:var(--red);font-style:normal}
+.campaign-frame,.feature-image{background:#f0eeee;border-color:var(--line)}
+.campaign-top,.campaign-caption,.campaign-caption strong,.campaign-caption span{color:#333!important}
+.campaign-caption a{color:#222;border-color:#aaa}
+.hero-bottom{color:#666;border-color:var(--line)}
+.brand-intro,.services-section{background:#f0eeee;border-color:var(--line)}
+.intro-grid h2{color:#171717}
+.work-section,.about-section{background:#faf9f8}
+.feature-details>p:not(.eyebrow){color:#626262}
+.feature-details dl,.feature-details dl div,.gallery-heading{border-color:var(--line)}
+.feature-details dt{color:#777}
+.feature-details dd{color:#222}
+.lookbook-card figcaption{color:#555}
+.project-note{background:#efeded}
+.project-note p{color:#555}
+.service-grid{border-color:#d8d4d4}
+.service-card,.service-card:first-child,.service-card:nth-child(3){border-color:#dedada}
+.service-card p{color:#626262}
+.service-card>a{border-color:#dedada;color:#222}
+.scope-note{color:#666}
+.about-image{background:#efeded;border-color:var(--line)}
+.about-image p{color:#555}
+.about-copy h2{color:#171717}
+.about-lead{color:#333}
+.about-copy>p:not(.eyebrow):not(.about-lead){color:#626262}
+.skills span{border-color:#d7d2d2;color:#333}
+.contact-section{background:#171717}
+.contact-wrap h2{color:#fff}
+.contact-wrap>.eyebrow{color:#bbb}
+.contact-bottom p{color:#d0d0d0}
+.contact-email{color:#ff777b}
+.menu-toggle{border-color:#ccc;background:#fff}
+@media(max-width:640px){.category-nav{background:#faf9f8;box-shadow:0 12px 18px rgba(0,0,0,.06)}.category-nav a{color:#222;border-color:var(--line)}.hero-heading{min-height:300px}.campaign-image img{object-fit:contain}}
