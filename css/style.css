@@ -273,3 +273,42 @@ button{font:inherit}
 .contact-link:active{background:#2443AA !important;border-color:#2443AA;color:#fff !important}
 .contact-link svg{display:block;width:19px;height:19px;flex:0 0 19px;color:currentColor}
 @media(max-width:640px){.contact-links{gap:10px}.contact-link{font-size:9px}}
+
+
+/* About section: readable long-form introduction */
+.about-copy h2 {
+  max-width: 680px;
+  margin-bottom: 26px;
+  font-size: clamp(54px, 6.2vw, 82px);
+  line-height: .98;
+}
+.about-copy .about-lead {
+  max-width: 590px;
+  margin: 0 0 18px;
+  color: #292929;
+  font-size: clamp(17px, 1.65vw, 21px);
+  font-weight: 700;
+  line-height: 1.55;
+}
+.about-story {
+  max-width: 620px;
+}
+.about-story p {
+  margin: 0 0 15px;
+  color: #5d5d5d;
+  font-size: 12px;
+  line-height: 1.95;
+}
+.about-story p:last-child { margin-bottom: 0; }
+.about-copy .skills { margin-top: 25px; }
+@media (max-width: 640px) {
+  .about-copy h2 {
+    margin-bottom: 20px;
+    font-size: clamp(51px, 12vw, 68px);
+  }
+  .about-copy .about-lead { font-size: 17px; }
+  .about-story p {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+}
