@@ -134,7 +134,7 @@ body{font-size:16px;line-height:1.7}
 }
 .maison-case .section-top h2 em,
 .maison-case .maison-details h3 em{
-  color:#D71920!important;
+  color:#3157D5!important;
 }
 .maison-case .section-top>p,
 .maison-details>p:not(.eyebrow){
@@ -147,7 +147,7 @@ body{font-size:16px;line-height:1.7}
 .maison-details dd{color:#172033!important}
 .maison-details .maison-password{color:#4b5568!important}
 .maison-details .maison-password code{
-  background:#D71920!important;
+  background:#3157D5!important;
   color:#fff!important;
 }
 .maison-case .project-note{
@@ -209,8 +209,8 @@ body{font-size:16px;line-height:1.7}
   }
   html:not(.dark) .category-nav a:hover,
   html:not(.dark) .category-nav a:focus-visible{
-    background:#D71920!important;
-    border-color:#D71920!important;
+    background:#3157D5!important;
+    border-color:#3157D5!important;
     color:#fff!important;
   }
   html:not(.dark) .service-card,
@@ -222,7 +222,7 @@ body{font-size:16px;line-height:1.7}
   html:not(.dark) .maison-case .section-top h2,
   html:not(.dark) .maison-case .maison-details h3{color:#172033!important}
   html:not(.dark) .maison-case .section-top h2 em,
-  html:not(.dark) .maison-case .maison-details h3 em{color:#D71920!important}
+  html:not(.dark) .maison-case .maison-details h3 em{color:#3157D5!important}
   html:not(.dark) .maison-case .section-top>p,
   html:not(.dark) .maison-details>p:not(.eyebrow){color:#4b5568!important}
   html:not(.dark) .maison-details dt{color:#6b7280!important}
@@ -240,9 +240,9 @@ html:not(.dark) .maison-case .maison-details .solid-link{
   display:inline-flex!important;
   align-items:center!important;
   justify-content:space-between!important;
-  background:#D71920!important;
+  background:#3157D5!important;
   color:#fff!important;
-  border:1px solid #D71920!important;
+  border:1px solid #3157D5!important;
   opacity:1!important;
   visibility:visible!important;
 }
@@ -251,7 +251,7 @@ html:not(.dark) .maison-case .maison-details .maison-password{
   color:#4b5568!important;
 }
 html:not(.dark) .maison-case .maison-details .maison-password code{
-  background:#D71920!important;
+  background:#3157D5!important;
   color:#fff!important;
 }
 html:not(.dark) .maison-case .maison-cover-copy,
@@ -259,8 +259,8 @@ html:not(.dark) .maison-case .maison-cover-top,
 html:not(.dark) .maison-case .maison-cover-bottom{
   color:#fff8f3!important;
 }
-html:not(.dark) .maison-case .maison-cover-copy small{color:#f0c2c6!important}
-html:not(.dark) .maison-case .maison-cover-copy strong em{color:#f0c2c6!important}
+html:not(.dark) .maison-case .maison-cover-copy small{color:#a9bdff!important}
+html:not(.dark) .maison-case .maison-cover-copy strong em{color:#a9bdff!important}
 html:not(.dark) .maison-case .maison-cover-copy>span{
   background:#fff8f3!important;
   color:#3a2527!important;
@@ -303,3 +303,9 @@ html:not(.dark) .category-nav a:hover,html:not(.dark) .category-nav a:focus-visi
 html:not(.dark) .maison-case .section-top h2 em,html:not(.dark) .maison-case .maison-details h3 em{color:#3157D5!important}
 .maison-details .maison-password code,.maison-case .maison-details .maison-password code{background:#3157D5!important;color:#fff!important}
 html:not(.dark) .maison-case .maison-details .solid-link{background:#3157D5!important;border-color:#3157D5!important}
+
+
+/* Blue theme restoration: ensure every primary accent uses the original blue. */
+.brand-mark{color:#3157D5!important}
+.announcement{background:#3157D5!important;color:#fff!important}
+.theme-toggle{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
