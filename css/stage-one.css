@@ -1,0 +1,120 @@
+/* Stage 1: focused usability fixes. Keeps the existing blue-led visual system. */
+.header-main{
+  grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr);
+  gap:clamp(8px,1.5vw,18px);
+}
+.header-contact{justify-self:end}
+.theme-toggle{
+  position:static!important;
+  inset:auto!important;
+  z-index:auto!important;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  justify-self:center;
+  min-width:76px;
+  min-height:44px;
+  margin:0;
+  padding:0 13px;
+  border:1px solid #3157D5!important;
+  border-radius:4px!important;
+  background:#3157D5!important;
+  color:#fff!important;
+  font:800 10px/1 "DM Sans",Arial,sans-serif;
+  letter-spacing:.1em;
+  cursor:pointer;
+}
+.theme-toggle:focus-visible,.copy-email:focus-visible{
+  outline:3px solid #8EA8FF;
+  outline-offset:3px;
+}
+.contact-email{
+  display:inline-flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+  max-width:100%;
+}
+.contact-email-text{
+  min-width:0;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+}
+.copy-email{
+  min-height:40px;
+  padding:8px 12px;
+  border:1px solid #3157D5;
+  border-radius:3px;
+  background:#3157D5;
+  color:#fff;
+  font:800 9px/1.2 "DM Sans",Arial,sans-serif;
+  letter-spacing:.1em;
+  cursor:pointer;
+}
+.copy-email:hover{background:#2443AA;border-color:#2443AA}
+.contact-button[href^="mailto:"]{text-decoration:none}
+.shots{min-width:0}
+.shots figure{min-width:0}
+.shots img{display:block;max-width:100%;height:auto}
+.maison-case .maison-cover{
+  background:#fff!important;
+  isolation:isolate;
+}
+.maison-case .maison-cover:before,
+.maison-case .maison-cover:after{display:none!important}
+.maison-case .maison-cover-image{
+  z-index:1!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:#fff!important;
+}
+@media(max-width:900px){
+  .header-main{grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr)}
+}
+@media(max-width:640px){
+  .header-main{
+    grid-template-columns:minmax(0,1fr) auto auto;
+    gap:9px;
+    height:74px;
+  }
+  .header-main .brand{grid-column:1;min-width:0}
+  .header-main .theme-toggle{grid-column:2}
+  .header-main .menu-toggle{grid-column:3}
+  .theme-toggle{min-width:68px;min-height:44px;padding:0 10px;font-size:9px}
+  .contact-email{align-items:flex-start;flex-direction:column;gap:8px}
+  .contact-email-text{font-size:clamp(13px,4vw,16px)}
+  .copy-email{min-height:44px}
+  .shots{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:14px!important;
+  }
+  .shots figure:first-child{grid-column:auto!important}
+  .shots img{
+    width:100%;
+    aspect-ratio:16/10;
+    object-fit:contain!important;
+    background:#f2f4f8;
+  }
+  .maison-case .maison-cover{min-height:0!important;padding:0!important}
+  .maison-case .maison-cover-image{
+    position:relative!important;
+    inset:auto!important;
+    width:100%;
+    height:auto!important;
+    max-height:none!important;
+  }
+}
+@media(max-width:360px){
+  .container{width:calc(100% - 28px)}
+  .announcement{padding-inline:8px;font-size:6px!important;letter-spacing:.06em!important}
+  .header-main{gap:6px}
+  .brand-mark{width:42px!important;height:42px!important}
+  .brand-name{font-size:24px!important}
+  .brand-sub{font-size:6px!important}
+  .theme-toggle{min-width:62px;padding-inline:7px}
+  .menu-toggle{width:40px!important;height:40px!important}
+}
+html,body{max-width:100%;overflow-x:clip}
+*,*::before,*::after{min-width:0}
+img,svg,video,iframe{max-width:100%}
+.contact-links,.contact-bottom,.contact-wrap,.work-grid,.shots,.maison-project{min-width:0;max-width:100%}
