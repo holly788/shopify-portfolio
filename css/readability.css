@@ -327,3 +327,22 @@ html:not(.dark) .category-nav a:focus-visible{color:#fff!important}
 html:not(.dark) .maison-case .maison-details .solid-link,
 html:not(.dark) .maison-case .maison-details .solid-link span{color:#fff!important}
 .password-note code,.maison-password code{color:#172033!important}
+
+
+/* Restore the intended mixed palette: blue + red accents with white/black neutrals. */
+:root{--red:#D71920!important}
+.announcement{background:#D71920!important;color:#fff!important}
+.brand-mark{color:#D71920!important;fill:#D71920!important}
+.hero-heading{box-shadow:inset 5px 0 0 #D71920!important}
+.hero h1 em,.contact-wrap h2 em{color:#D71920!important}
+.hero-heading .solid-link,.contact-button,.theme-toggle{
+  background:#D71920!important;border-color:#D71920!important;color:#fff!important
+}
+.hero-heading .solid-link span,.contact-button span,.theme-toggle{color:#fff!important}
+.service-icon,.service-card>a b,.about-copy h2 em{color:#D71920!important}
+html:not(.dark) .hero-heading .solid-link,
+html:not(.dark) .contact-button,
+html:not(.dark) .theme-toggle{background:#D71920!important;border-color:#D71920!important;color:#fff!important}
+html.dark .hero-heading .solid-link,
+html.dark .contact-button,
+html.dark .theme-toggle{background:#D71920!important;border-color:#D71920!important;color:#fff!important}
