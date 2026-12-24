@@ -33,10 +33,18 @@
   button.type = 'button';
   button.className = 'theme-toggle';
   const set = dark => { root.classList.toggle('dark', dark); button.textContent = dark ? 'Light mode' : 'Dark mode'; };
-  // Start in the same light theme on every device; the toggle changes the current view.
-  set(false);
+  // Default to light mode, then restore the visitor's saved preference.
+  let savedTheme = 'light';
+  try {
+    savedTheme = localStorage.getItem('eniola-theme') || 'light';
+  } catch (_) {}
+  set(savedTheme === 'dark');
   button.onclick = () => {
-    set(!root.classList.contains('dark'));
+    const dark = !root.classList.contains('dark');
+    set(dark);
+    try {
+      localStorage.setItem('eniola-theme', dark ? 'dark' : 'light');
+    } catch (_) {}
   };
   document.body.appendChild(button);
 })();
