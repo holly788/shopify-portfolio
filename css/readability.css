@@ -346,3 +346,27 @@ html:not(.dark) .theme-toggle{background:#D71920!important;border-color:#D71920!
 html.dark .hero-heading .solid-link,
 html.dark .contact-button,
 html.dark .theme-toggle{background:#D71920!important;border-color:#D71920!important;color:#fff!important}
+
+
+/* Blue is the dominant brand colour; red remains a restrained secondary accent. */
+:root{--red:#3157D5!important}
+.announcement{background:#3157D5!important;color:#fff!important}
+.hero-heading .solid-link,.feature-details>.solid-link,.contact-button,.theme-toggle,
+.maison-case .maison-details .solid-link,.work-actions .work-button{
+  background:#3157D5!important;border-color:#3157D5!important;color:#fff!important
+}
+.hero-heading .solid-link span,.feature-details>.solid-link span,
+.contact-button span,.maison-case .maison-details .solid-link span{color:#fff!important}
+.brand-sub,.hero h1 em,.contact-wrap h2 em,.contact-email,.footer-bottom a,
+.work-body .work-status,.work-actions a,.category-nav a::after{
+  color:#3157D5!important
+}
+.category-nav{border-top-color:rgba(49,87,213,.22)!important}
+.category-nav::before,.category-nav a::after{background:#3157D5!important}
+html:not(.dark) .category-nav a:hover,
+html:not(.dark) .category-nav a:focus-visible{background:#3157D5!important;color:#fff!important}
+html.dark .category-nav a:hover,
+html.dark .category-nav a:focus-visible{background:#3157D5!important;color:#fff!important}
+/* Red is reserved for small brand highlights, not large controls or surfaces. */
+.brand-mark,.hero-heading{border-color:#D71920!important}
+.hero-heading{box-shadow:inset 5px 0 0 #D71920!important}
