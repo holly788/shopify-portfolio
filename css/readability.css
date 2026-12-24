@@ -969,3 +969,33 @@ a:focus-visible,button:focus-visible{outline:3px solid #E0525B!important;outline
   html.dark .project-note p,
   html.dark .maison-note p{color:#C0CAD9!important}
 }
+
+
+/* Accessibility and responsive safeguards — retain the established blue-led palette. */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #E0525B;
+  outline-offset: 3px;
+}
+:where(button, .header-contact, .solid-link, .contact-button, .work-button, .category-nav a) {
+  touch-action: manipulation;
+}
+img {
+  max-width: 100%;
+}
+@media (max-width: 640px) {
+  .header-contact, .solid-link, .contact-button, .work-button, .theme-toggle {
+    min-height: 44px;
+  }
+  .work-actions a, .contact-links a {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
