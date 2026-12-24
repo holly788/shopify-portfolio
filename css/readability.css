@@ -402,35 +402,40 @@ html.dark .hero-heading{box-shadow:inset 5px 0 0 #D71920!important}
 html.dark .brand-mark{color:#D71920!important;fill:#D71920!important}
 
 
-/* Hero treatment: blue first; let red accents appear in later sections. */
-.hero-heading{
+/* Light theme: blue hero. Dark theme: retain the dark surface and its blue accents. */
+html:not(.dark) .hero-heading{
   background:#3157D5!important;
   border-color:#3157D5!important;
   box-shadow:none!important;
   color:#fff!important;
 }
-.hero-heading .eyebrow,
-.hero-heading h1,
-.hero-heading .hero-description,
-.hero-heading .hero-bottom{color:#fff!important}
-.hero-heading h1 em{color:#dbe5ff!important}
-.hero-heading .solid-link{
+html:not(.dark) .hero-heading .eyebrow,
+html:not(.dark) .hero-heading h1,
+html:not(.dark) .hero-heading .hero-description,
+html:not(.dark) .hero-heading .hero-bottom{color:#fff!important}
+html:not(.dark) .hero-heading h1 em{color:#dbe5ff!important}
+html:not(.dark) .hero-heading .solid-link{
   background:#fff!important;
   border-color:#fff!important;
   color:#2443AA!important;
 }
-.hero-heading .solid-link span{color:#2443AA!important}
+html:not(.dark) .hero-heading .solid-link span{color:#2443AA!important}
+
+/* Dark theme follows the site's dark surfaces instead of using a blue panel. */
 html.dark .hero-heading{
-  background:#3157D5!important;
-  border-color:#3157D5!important;
-  box-shadow:none!important;
+  background:#111!important;
+  border-color:#282828!important;
+  box-shadow:inset 5px 0 0 #3157D5!important;
+  color:#fff!important;
 }
 html.dark .hero-heading .eyebrow,
 html.dark .hero-heading h1,
 html.dark .hero-heading .hero-description,
 html.dark .hero-heading .hero-bottom{color:#fff!important}
-html.dark .hero-heading h1 em{color:#dbe5ff!important}
+html.dark .hero-heading h1 em{color:#a9bdff!important}
 html.dark .hero-heading .solid-link{
-  background:#fff!important;border-color:#fff!important;color:#2443AA!important
+  background:#3157D5!important;
+  border-color:#3157D5!important;
+  color:#fff!important;
 }
-html.dark .hero-heading .solid-link span{color:#2443AA!important}
+html.dark .hero-heading .solid-link span{color:#fff!important}
