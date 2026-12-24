@@ -439,3 +439,83 @@ html.dark .hero-heading .solid-link{
   color:#fff!important;
 }
 html.dark .hero-heading .solid-link span{color:#fff!important}
+
+
+/* Final brand-colour system: blue leads, red is a small accent, neutrals carry the layout. */
+.announcement{
+  min-height:32px!important;
+  padding:7px 14px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  background:#3157D5!important;
+  color:#fff!important;
+}
+.announcement span{color:#dbe5ff!important}
+.brand-mark{color:#3157D5!important;fill:#3157D5!important}
+.brand-mark path:nth-child(2){fill:#3157D5!important}
+.brand-mark path:nth-child(3){stroke:#3157D5!important}
+.brand-sub{color:#3157D5!important}
+html.dark .brand-mark{color:#3157D5!important;fill:#3157D5!important}
+html.dark .brand-sub{color:#a9bdff!important}
+
+/* Keep the header calm so the blue announcement bar and logo read clearly. */
+html:not(.dark) .site-header,
+html:not(.dark) .category-nav{background:#fff!important;color:#172033!important}
+html.dark .site-header,
+html.dark .category-nav{background:#111!important;color:#f8fafc!important}
+
+/* Light mode gets the blue hero; dark mode keeps a dark hero surface. */
+html:not(.dark) .hero-heading{
+  background:#3157D5!important;border-color:#3157D5!important;
+  box-shadow:none!important;color:#fff!important;
+}
+html:not(.dark) .hero-heading .eyebrow,
+html:not(.dark) .hero-heading h1,
+html:not(.dark) .hero-heading .hero-description,
+html:not(.dark) .hero-heading .hero-bottom{color:#fff!important}
+html:not(.dark) .hero-heading h1 em{color:#dbe5ff!important}
+html:not(.dark) .hero-heading .solid-link{
+  background:#fff!important;border-color:#fff!important;color:#2443AA!important;
+}
+html:not(.dark) .hero-heading .solid-link span{color:#2443AA!important}
+html.dark .hero-heading{
+  background:#111!important;border-color:#282828!important;
+  box-shadow:inset 5px 0 0 #3157D5!important;color:#fff!important;
+}
+html.dark .hero-heading .eyebrow,
+html.dark .hero-heading h1,
+html.dark .hero-heading .hero-description,
+html.dark .hero-heading .hero-bottom{color:#fff!important}
+html.dark .hero-heading h1 em{color:#a9bdff!important}
+html.dark .hero-heading .solid-link{
+  background:#3157D5!important;border-color:#3157D5!important;color:#fff!important;
+}
+html.dark .hero-heading .solid-link span{color:#fff!important}
+
+/* Blue is used for navigation and primary actions; red only for small highlights. */
+.hero-heading .solid-link,.feature-details>.solid-link,.contact-button,
+.theme-toggle,.maison-case .maison-details .solid-link,.work-actions .work-button{
+  background:#3157D5!important;border-color:#3157D5!important;color:#fff!important;
+}
+.hero-heading .solid-link span,.feature-details>.solid-link span,
+.contact-button span,.maison-case .maison-details .solid-link span{color:#fff!important}
+html:not(.dark) .hero-heading .solid-link{background:#fff!important;border-color:#fff!important;color:#2443AA!important}
+html:not(.dark) .hero-heading .solid-link span{color:#2443AA!important}
+.brand-sub,.hero h1 em,.contact-wrap h2 em,.contact-email,.footer-bottom a,
+.work-body .work-status,.work-actions a:not(.work-button){color:#3157D5!important}
+html.dark .brand-sub,html.dark .hero h1 em,html.dark h1 em,html.dark h2 em,html.dark h3 em,
+html.dark .contact-email,html.dark .footer-bottom a,
+html.dark .work-body .work-status,html.dark .work-actions a:not(.work-button){color:#a9bdff!important}
+.service-icon,.service-card>a b,.about-copy h2 em{color:#D71920!important}
+html.dark .service-icon,html.dark .service-card>a b,html.dark .about-copy h2 em{color:#ff6b70!important}
+.category-nav{border-top-color:rgba(49,87,213,.22)!important}
+.category-nav::before,.category-nav a::after{background:#3157D5!important}
+.category-nav a:hover,.category-nav a:focus-visible{
+  background:#3157D5!important;border-color:#3157D5!important;color:#fff!important;
+}
+html.dark .category-nav a{color:#f8fafc!important}
+html.dark .category-nav a:hover,html.dark .category-nav a:focus-visible{
+  background:#3157D5!important;border-color:#3157D5!important;color:#fff!important;
+}
