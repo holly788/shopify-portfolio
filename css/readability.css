@@ -228,3 +228,56 @@ body{font-size:16px;line-height:1.7}
   html:not(.dark) .maison-details dt{color:#6b7280!important}
   html:not(.dark) .maison-details dd{color:#172033!important}
 }
+
+
+/* Maison Sienna light-theme contrast and controls: desktop and mobile. */
+html:not(.dark) .maison-case .maison-capabilities span{
+  color:#344054!important;
+  border-color:#d8dee8!important;
+  background:#fff!important;
+}
+html:not(.dark) .maison-case .maison-details .solid-link{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  background:#D71920!important;
+  color:#fff!important;
+  border:1px solid #D71920!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html:not(.dark) .maison-case .maison-details .solid-link span{color:#fff!important}
+html:not(.dark) .maison-case .maison-details .maison-password{
+  color:#4b5568!important;
+}
+html:not(.dark) .maison-case .maison-details .maison-password code{
+  background:#D71920!important;
+  color:#fff!important;
+}
+html:not(.dark) .maison-case .maison-cover-copy,
+html:not(.dark) .maison-case .maison-cover-top,
+html:not(.dark) .maison-case .maison-cover-bottom{
+  color:#fff8f3!important;
+}
+html:not(.dark) .maison-case .maison-cover-copy small{color:#f0c2c6!important}
+html:not(.dark) .maison-case .maison-cover-copy strong em{color:#f0c2c6!important}
+html:not(.dark) .maison-case .maison-cover-copy>span{
+  background:#fff8f3!important;
+  color:#3a2527!important;
+}
+html:not(.dark) .maison-case .shots-maison{
+  background:#eef1f7!important;
+}
+html:not(.dark) .maison-case .shots-maison figcaption{color:#344054!important}
+html:not(.dark) .maison-case .project-note strong{color:#172033!important}
+html:not(.dark) .maison-case .project-note p{color:#4b5568!important}
+@media(max-width:640px){
+  html:not(.dark) .maison-case .maison-details .solid-link{
+    width:100%!important;
+    min-height:48px!important;
+    padding:15px 18px!important;
+  }
+  html:not(.dark) .maison-case .maison-capabilities span{
+    font-size:9px!important;
+  }
+}
