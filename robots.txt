@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://holly788.github.io/shopify-portfolio/sitemap.xml
