@@ -525,3 +525,63 @@ html.dark .category-nav a:hover,html.dark .category-nav a:focus-visible{
 @media(max-width:640px){
   .maison-cover-copy{display:none!important}
 }
+
+
+/* Blue-led brand palette with a visible red secondary accent across desktop and mobile. */
+:root{
+  --brand-blue:#3157D5;
+  --brand-red:#B4232D;
+  --brand-red-soft:rgba(180,35,45,.16);
+}
+html.dark{
+  --brand-red:#FF737A;
+  --brand-red-soft:rgba(255,115,122,.18);
+}
+
+/* Red appears in section markers, framing and small editorial details; blue stays primary. */
+.hero-heading{border-top:4px solid var(--brand-red)!important}
+html:not(.dark) .hero-heading .eyebrow span{color:#FFD7DA!important}
+html.dark .hero-heading .eyebrow span{color:#FFB8BD!important}
+
+.brand-intro{border-left:4px solid var(--brand-red)!important}
+.campaign-top span:first-child,
+.campaign-caption strong{color:var(--brand-red)!important}
+
+.section-top .eyebrow,
+.feature-details>.eyebrow,
+.maison-details>.eyebrow,
+.about-copy>.eyebrow,
+.contact-wrap>.eyebrow{color:var(--brand-red)!important}
+
+.work-card{border-top:3px solid var(--brand-red)!important}
+.work-body .work-status{color:var(--brand-red)!important}
+.feature-image{border-top:3px solid var(--brand-red)!important}
+.maison-case{border-top:2px solid var(--brand-red)!important}
+.maison-case .maison-capabilities span{border-color:var(--brand-red-soft)!important}
+
+.service-card{
+  border-top:3px solid var(--brand-red)!important;
+  background-image:linear-gradient(180deg,var(--brand-red-soft),transparent 34%)!important;
+}
+.service-card>span,
+.service-icon,
+.service-card>a b,
+.about-copy h2 em{color:var(--brand-red)!important}
+
+.about-image{border-top:3px solid var(--brand-red)!important}
+.skills span{border-color:var(--brand-red-soft)!important}
+.contact-section{border-top:3px solid var(--brand-red)!important}
+.contact-bottom p{border-left:3px solid var(--brand-red)!important;padding-left:16px!important}
+.site-footer{border-top:3px solid var(--brand-red)!important}
+
+/* Keep all primary actions blue and preserve readable red accents in both themes. */
+.hero-heading .solid-link,
+.feature-details>.solid-link,
+.contact-button,
+.theme-toggle,
+.maison-case .maison-details .solid-link,
+.work-actions .work-button{background:var(--brand-blue)!important;border-color:var(--brand-blue)!important;color:#fff!important}
+html:not(.dark) .hero-heading .solid-link{background:#fff!important;border-color:#fff!important;color:#2443AA!important}
+html:not(.dark) .hero-heading .solid-link span{color:#2443AA!important}
+html.dark .hero-heading .solid-link{background:var(--brand-blue)!important;border-color:var(--brand-blue)!important;color:#fff!important}
+html.dark .hero-heading .solid-link span{color:#fff!important}
