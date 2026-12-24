@@ -281,25 +281,3 @@ html:not(.dark) .maison-case .project-note p{color:#4b5568!important}
     font-size:9px!important;
   }
 }
-
-
-/* One accent colour across desktop, mobile and both themes. */
-:root{--red:#D71920;--red-dark:#A91018}
-.brand-mark path[fill="#3157D5"]{fill:#D71920!important}
-.brand-mark path[stroke="#3157D5"]{stroke:#D71920!important}
-.brand-sub,.footer-brand .brand-sub,.hero h1 em,.contact-wrap h2 em,
-.contact-email,.footer-bottom a,.work-body .work-status,
-.work-actions a,.maison-case h2 em,.maison-case h3 em{
-  color:#D71920!important;
-}
-.work-actions .work-button{
-  background:#D71920!important;
-  border-color:#D71920!important;
-  color:#fff!important;
-}
-.contact-link{color:#D71920!important}
-.contact-link:hover,.contact-link:focus-visible{
-  background:#D71920!important;
-  border-color:#D71920!important;
-  color:#fff!important;
-}
