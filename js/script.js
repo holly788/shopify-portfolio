@@ -47,16 +47,19 @@
   const root = document.documentElement;
   const button = document.createElement("button");
   const themeMeta = document.querySelector("#theme-color");
+  const headerMain = document.querySelector(".header-main");
+  const brand = headerMain && headerMain.querySelector(".brand");
 
   button.type = "button";
   button.className = "theme-toggle";
-  button.setAttribute("aria-label", "Toggle colour theme");
   button.setAttribute("aria-pressed", "false");
-  button.title = "Toggle colour theme";
+  button.title = "Switch colour theme";
+  button.setAttribute("aria-label", "Switch to dark mode");
 
   const setTheme = dark => {
     root.classList.toggle("dark", dark);
-    button.textContent = dark ? "Light mode" : "Dark mode";
+    button.textContent = dark ? "LIGHT" : "DARK";
+    button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
     button.setAttribute("aria-pressed", String(dark));
     if (themeMeta) themeMeta.setAttribute("content", dark ? "#111827" : "#F7F8FC");
   };
@@ -76,7 +79,8 @@
     } catch (_) {}
   });
 
-  document.body.appendChild(button);
+  if (brand) brand.after(button);
+  else document.body.appendChild(button);
 })();
 
 (() => {
@@ -125,5 +129,46 @@
     });
 
     media.replaceWith(gallery);
+  });
+})();
+
+(() => {
+  "use strict";
+  const button = document.querySelector(".copy-email");
+  const status = document.querySelector(".copy-email-status");
+  if (!button) return;
+
+  const copyText = async value => {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(value);
+      return;
+    }
+    const field = document.createElement("textarea");
+    field.value = value;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.appendChild(field);
+    field.select();
+    const copied = document.execCommand("copy");
+    field.remove();
+    if (!copied) throw new Error("Copy command unavailable");
+  };
+
+  button.addEventListener("click", async () => {
+    const email = button.getAttribute("data-copy-email");
+    if (!email) return;
+    try {
+      await copyText(email);
+      button.textContent = "COPIED";
+      if (status) status.textContent = "Email address copied.";
+    } catch (_) {
+      button.textContent = "COPY FAILED";
+      if (status) status.textContent = "Please select and copy the email address.";
+    }
+    window.setTimeout(() => {
+      button.textContent = "COPY EMAIL";
+      if (status) status.textContent = "";
+    }, 2200);
   });
 })();
