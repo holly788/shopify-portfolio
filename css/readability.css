@@ -729,3 +729,243 @@ html.dark .site-footer{border-top:3px solid #FF737A!important}
   html.dark .service-card:first-child,
   html.dark .service-card:nth-child(n){background:var(--dark-surface)!important}
 }
+
+
+/* Final text-contrast and visibility rules for every section, theme and viewport. */
+html:not(.dark){
+  color-scheme:light;
+  --text-primary:#172033;
+  --text-secondary:#4B5568;
+  --text-link:#2443AA;
+  --text-red:#A51D27;
+  --surface-page:#FFFFFF;
+  --surface-card:#F6F7FA;
+  --surface-border:#D8DEE9;
+}
+html.dark{
+  --text-primary:#F4F6FC;
+  --text-secondary:#C0CAD9;
+  --text-link:#B9C8FF;
+  --text-red:#FF9298;
+  --surface-page:#090D16;
+  --surface-card:#101827;
+  --surface-border:#344158;
+}
+
+/* Light mode: dark readable text on light surfaces. */
+html:not(.dark) body,
+html:not(.dark) main{color:var(--text-primary)!important;background:var(--surface-page)!important}
+html:not(.dark) .site-header,
+html:not(.dark) .category-nav,
+html:not(.dark) .site-footer{color:var(--text-primary)!important}
+html:not(.dark) .brand-name,
+html:not(.dark) .footer-brand .brand-name,
+html:not(.dark) .work-body h3,
+html:not(.dark) .feature-details h3,
+html:not(.dark) .maison-details h3,
+html:not(.dark) .service-card h3,
+html:not(.dark) .about-copy h2,
+html:not(.dark) .contact-wrap h2,
+html:not(.dark) .section-top h2{color:var(--text-primary)!important}
+html:not(.dark) .header-note,
+html:not(.dark) .footer-top p,
+html:not(.dark) .footer-top>a:last-child,
+html:not(.dark) .hero-description,
+html:not(.dark) .hero-bottom,
+html:not(.dark) .intro-copy,
+html:not(.dark) .section-top>p,
+html:not(.dark) .work-body>p:not(.work-status),
+html:not(.dark) .feature-details>p:not(.eyebrow),
+html:not(.dark) .maison-details>p:not(.eyebrow),
+html:not(.dark) .service-card p,
+html:not(.dark) .scope-note,
+html:not(.dark) .about-story p,
+html:not(.dark) .about-copy>p:not(.eyebrow),
+html:not(.dark) .about-image>p,
+html:not(.dark) .contact-bottom p,
+html:not(.dark) .project-note p,
+html:not(.dark) .maison-note p,
+html:not(.dark) .footer-bottom{color:var(--text-secondary)!important}
+html:not(.dark) .eyebrow,
+html:not(.dark) .section-top .eyebrow,
+html:not(.dark) .feature-details>.eyebrow,
+html:not(.dark) .maison-details>.eyebrow,
+html:not(.dark) .about-copy>.eyebrow,
+html:not(.dark) .contact-wrap>.eyebrow,
+html:not(.dark) .service-card>span,
+html:not(.dark) .service-icon,
+html:not(.dark) .service-card>a b,
+html:not(.dark) .project-note strong,
+html:not(.dark) .maison-note strong{color:var(--text-red)!important}
+html:not(.dark) .brand-sub,
+html:not(.dark) .contact-email,
+html:not(.dark) .footer-bottom a,
+html:not(.dark) .work-body .work-status,
+html:not(.dark) .work-actions a:not(.work-button),
+html:not(.dark) .contact-link{color:var(--text-link)!important}
+html:not(.dark) .feature-details dt,
+html:not(.dark) .maison-details dt{color:var(--text-secondary)!important}
+html:not(.dark) .feature-details dd,
+html:not(.dark) .maison-details dd,
+html:not(.dark) .password-note,
+html:not(.dark) .maison-password{color:var(--text-primary)!important}
+html:not(.dark) .project-note,
+html:not(.dark) .maison-note,
+html:not(.dark) .work-card,
+html:not(.dark) .service-card,
+html:not(.dark) .feature-image,
+html:not(.dark) .about-image{color:var(--text-primary)!important;border-color:var(--surface-border)!important}
+html:not(.dark) .project-note,
+html:not(.dark) .maison-note,
+html:not(.dark) .work-card,
+html:not(.dark) .service-card{background-color:var(--surface-card)!important}
+html:not(.dark) .skills span,
+html:not(.dark) .maison-capabilities span{color:var(--text-primary)!important}
+html:not(.dark) .shots figcaption{color:var(--text-secondary)!important}
+html:not(.dark) .category-nav a{color:var(--text-primary)!important}
+html:not(.dark) .category-nav a:hover,
+html:not(.dark) .category-nav a:focus-visible{color:#fff!important;background:#3157D5!important}
+html:not(.dark) .announcement,
+html:not(.dark) .header-contact,
+html:not(.dark) .hero-heading,
+html:not(.dark) .hero-heading .eyebrow,
+html:not(.dark) .hero-heading .eyebrow span,
+html:not(.dark) .hero-heading h1,
+html:not(.dark) .hero-heading .hero-description,
+html:not(.dark) .hero-heading .hero-bottom,
+html:not(.dark) .hero-heading .solid-link span{color:#fff!important}
+html:not(.dark) .hero-heading h1 em{color:#E2E9FF!important}
+html:not(.dark) .hero-heading .solid-link{background:#fff!important;border-color:#fff!important;color:#2443AA!important}
+html:not(.dark) .hero-heading .solid-link span{color:#2443AA!important}
+html:not(.dark) .contact-button,
+html:not(.dark) .theme-toggle,
+html:not(.dark) .feature-details>.solid-link,
+html:not(.dark) .maison-details>.solid-link,
+html:not(.dark) .work-actions .work-button{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
+html:not(.dark) .contact-button *,
+html:not(.dark) .feature-details>.solid-link *,
+html:not(.dark) .maison-details>.solid-link *,
+html:not(.dark) .work-actions .work-button *{color:#fff!important}
+
+/* Dark mode: light readable text on dark surfaces, with accessible accent colours. */
+html.dark body,
+html.dark main{color:var(--text-primary)!important;background:var(--surface-page)!important}
+html.dark .site-header,
+html.dark .category-nav,
+html.dark .site-footer,
+html.dark .hero-heading,
+html.dark .brand-intro,
+html.dark .services-section,
+html.dark .contact-section,
+html.dark .maison-case{color:var(--text-primary)!important}
+html.dark .brand-name,
+html.dark .footer-brand .brand-name,
+html.dark .work-body h3,
+html.dark .feature-details h3,
+html.dark .maison-details h3,
+html.dark .service-card h3,
+html.dark .about-copy h2,
+html.dark .contact-wrap h2,
+html.dark .section-top h2,
+html.dark .hero-heading h1{color:var(--text-primary)!important}
+html.dark .header-note,
+html.dark .footer-top p,
+html.dark .footer-top>a:last-child,
+html.dark .hero-description,
+html.dark .hero-bottom,
+html.dark .intro-copy,
+html.dark .section-top>p,
+html.dark .work-body>p:not(.work-status),
+html.dark .feature-details>p:not(.eyebrow),
+html.dark .maison-details>p:not(.eyebrow),
+html.dark .service-card p,
+html.dark .scope-note,
+html.dark .about-story p,
+html.dark .about-copy>p:not(.eyebrow),
+html.dark .about-image>p,
+html.dark .contact-bottom p,
+html.dark .project-note p,
+html.dark .maison-note p,
+html.dark .footer-bottom,
+html.dark .shots figcaption{color:var(--text-secondary)!important}
+html.dark .eyebrow,
+html.dark .section-top .eyebrow,
+html.dark .feature-details>.eyebrow,
+html.dark .maison-details>.eyebrow,
+html.dark .about-copy>.eyebrow,
+html.dark .contact-wrap>.eyebrow,
+html.dark .service-card>span,
+html.dark .service-icon,
+html.dark .service-card>a b,
+html.dark .project-note strong,
+html.dark .maison-note strong,
+html.dark .about-copy h2 em{color:var(--text-red)!important}
+html.dark .brand-sub,
+html.dark .contact-email,
+html.dark .footer-bottom a,
+html.dark .work-body .work-status,
+html.dark .work-actions a:not(.work-button),
+html.dark .contact-link{color:var(--text-link)!important}
+html.dark .feature-details dt,
+html.dark .maison-details dt{color:#B4BED0!important}
+html.dark .feature-details dd,
+html.dark .maison-details dd,
+html.dark .password-note,
+html.dark .maison-password{color:#F4F6FC!important}
+html.dark .project-note,
+html.dark .maison-note,
+html.dark .work-card,
+html.dark .service-card,
+html.dark .feature-image,
+html.dark .about-image{
+  color:var(--text-primary)!important;
+  border-color:var(--surface-border)!important;
+}
+html.dark .project-note,
+html.dark .maison-note,
+html.dark .work-card,
+html.dark .service-card{background-color:var(--surface-card)!important}
+html.dark .skills span,
+html.dark .maison-capabilities span{background:#172338!important;color:#F4F6FC!important;border-color:#3A4963!important}
+html.dark .category-nav a{background:#131E31!important;border-color:#3A4963!important;color:#F4F6FC!important}
+html.dark .category-nav a:hover,
+html.dark .category-nav a:focus-visible{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
+html.dark .hero-heading .eyebrow,
+html.dark .hero-heading .eyebrow span,
+html.dark .hero-heading h1,
+html.dark .hero-heading .hero-description,
+html.dark .hero-heading .hero-bottom{color:#F4F6FC!important}
+html.dark .hero-heading h1 em{color:#B9C8FF!important}
+html.dark .announcement,
+html.dark .header-contact,
+html.dark .contact-button,
+html.dark .theme-toggle,
+html.dark .hero-heading .solid-link,
+html.dark .feature-details>.solid-link,
+html.dark .maison-details>.solid-link,
+html.dark .work-actions .work-button{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
+html.dark .announcement *,
+html.dark .header-contact *,
+html.dark .contact-button *,
+html.dark .theme-toggle *,
+html.dark .hero-heading .solid-link *,
+html.dark .feature-details>.solid-link *,
+html.dark .maison-details>.solid-link *,
+html.dark .work-actions .work-button *{color:#fff!important}
+html.dark .password-note code,
+html.dark .maison-password code{background:#26344C!important;color:#fff!important}
+
+/* Ensure keyboard focus is visible and typography stays legible at every breakpoint. */
+a:focus-visible,button:focus-visible{outline:3px solid #E0525B!important;outline-offset:3px!important}
+@media(max-width:640px){
+  html:not(.dark) .category-nav a{color:#172033!important;background:#F1F4F9!important}
+  html.dark .category-nav a{color:#F4F6FC!important;background:#131E31!important}
+  html:not(.dark) .service-card p,
+  html:not(.dark) .about-story p,
+  html:not(.dark) .project-note p,
+  html:not(.dark) .maison-note p{color:#4B5568!important}
+  html.dark .service-card p,
+  html.dark .about-story p,
+  html.dark .project-note p,
+  html.dark .maison-note p{color:#C0CAD9!important}
+}
