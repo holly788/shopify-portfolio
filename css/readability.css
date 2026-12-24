@@ -309,3 +309,21 @@ html:not(.dark) .maison-case .maison-details .solid-link{background:#3157D5!impo
 .brand-mark{color:#3157D5!important}
 .announcement{background:#3157D5!important;color:#fff!important}
 .theme-toggle{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
+
+
+/* Contrast fixes: readable text on every blue button and clear links on both themes. */
+.announcement,.header-contact,.hero-heading .solid-link,.feature-details>.solid-link,
+.contact-button,.theme-toggle,.maison-case .maison-details .solid-link,
+.work-actions .work-button{
+  color:#fff!important;
+}
+.work-actions a:not(.work-button){color:#3157D5!important}
+html.dark .work-actions a:not(.work-button){color:#a9bdff!important}
+html:not(.dark) .work-actions a:not(.work-button){color:#2443AA!important}
+.category-nav a{color:#f8fafc!important}
+html:not(.dark) .category-nav a{color:#172033!important}
+html:not(.dark) .category-nav a:hover,
+html:not(.dark) .category-nav a:focus-visible{color:#fff!important}
+html:not(.dark) .maison-case .maison-details .solid-link,
+html:not(.dark) .maison-case .maison-details .solid-link span{color:#fff!important}
+.password-note code,.maison-password code{color:#172033!important}
