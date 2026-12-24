@@ -400,3 +400,37 @@ html.dark .category-nav a:hover,
 html.dark .category-nav a:focus-visible{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
 html.dark .hero-heading{box-shadow:inset 5px 0 0 #D71920!important}
 html.dark .brand-mark{color:#D71920!important;fill:#D71920!important}
+
+
+/* Hero treatment: blue first; let red accents appear in later sections. */
+.hero-heading{
+  background:#3157D5!important;
+  border-color:#3157D5!important;
+  box-shadow:none!important;
+  color:#fff!important;
+}
+.hero-heading .eyebrow,
+.hero-heading h1,
+.hero-heading .hero-description,
+.hero-heading .hero-bottom{color:#fff!important}
+.hero-heading h1 em{color:#dbe5ff!important}
+.hero-heading .solid-link{
+  background:#fff!important;
+  border-color:#fff!important;
+  color:#2443AA!important;
+}
+.hero-heading .solid-link span{color:#2443AA!important}
+html.dark .hero-heading{
+  background:#3157D5!important;
+  border-color:#3157D5!important;
+  box-shadow:none!important;
+}
+html.dark .hero-heading .eyebrow,
+html.dark .hero-heading h1,
+html.dark .hero-heading .hero-description,
+html.dark .hero-heading .hero-bottom{color:#fff!important}
+html.dark .hero-heading h1 em{color:#dbe5ff!important}
+html.dark .hero-heading .solid-link{
+  background:#fff!important;border-color:#fff!important;color:#2443AA!important
+}
+html.dark .hero-heading .solid-link span{color:#2443AA!important}
