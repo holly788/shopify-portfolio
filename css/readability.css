@@ -281,3 +281,25 @@ html:not(.dark) .maison-case .project-note p{color:#4b5568!important}
     font-size:9px!important;
   }
 }
+
+
+/* Restore the portfolio's blue accent theme across desktop, mobile and both themes. */
+:root{--red:#3157D5!important}
+.brand-sub,.hero h1 em,.contact-wrap h2 em,.contact-email,.footer-bottom a,
+html:not(.dark) h1 em,html:not(.dark) h2 em,html:not(.dark) h3 em,
+html:not(.dark) .eyebrow span,html:not(.dark) .brand-sub,
+html:not(.dark) .footer-brand .brand-sub,html:not(.dark) .contact-email,
+html:not(.dark) .footer-bottom a{color:#3157D5!important}
+.header-contact span,.contact-wrap h2 em{color:#8EA8FF!important}
+.hero-heading .solid-link,.feature-details>.solid-link,.contact-button,.theme-toggle,
+html:not(.dark) .hero-heading .solid-link,html:not(.dark) .feature-details>.solid-link,
+.maison-case .maison-details .solid-link{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
+.category-nav{border-top-color:rgba(49,87,213,.18)!important}
+.category-nav::before,.category-nav a::after{background:#3157D5!important}
+.category-nav a:hover,.category-nav a:focus-visible,
+html:not(.dark) .category-nav a:hover,html:not(.dark) .category-nav a:focus-visible{background:#3157D5!important;border-color:#3157D5!important;color:#fff!important}
+.work-body .work-status,.work-actions a,.work-actions .work-button{color:#3157D5!important}
+.maison-case .section-top h2 em,.maison-case .maison-details h3 em,
+html:not(.dark) .maison-case .section-top h2 em,html:not(.dark) .maison-case .maison-details h3 em{color:#3157D5!important}
+.maison-details .maison-password code,.maison-case .maison-details .maison-password code{background:#3157D5!important;color:#fff!important}
+html:not(.dark) .maison-case .maison-details .solid-link{background:#3157D5!important;border-color:#3157D5!important}
