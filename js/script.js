@@ -57,22 +57,5 @@
     media.replaceWith(box);
   });
 
-  const cover = document.querySelector('.maison-cover');
-  if (cover) {
-    const pic = new Image();
-    pic.alt = 'Maison Sienna storefront homepage';
-    pic.loading = 'lazy';
-    pic.decoding = 'async';
-    pic.fetchPriority = 'low';
-    pic.style.cssText = 'display:block;width:100%;height:auto';
-    pic.onload = () => {
-      const a = document.createElement('a');
-      a.href = cover.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
-      a.setAttribute('aria-label', cover.getAttribute('aria-label'));
-      a.style.cssText = 'align-self:center;background:#111011;border:1px solid #292929';
-      a.appendChild(pic);
-      cover.replaceWith(a);
-    };
-    pic.src = 'images/maison-sienna-homepage.webp';
-  }
+
 })();
