@@ -33,13 +33,10 @@
   button.type = 'button';
   button.className = 'theme-toggle';
   const set = dark => { root.classList.toggle('dark', dark); button.textContent = dark ? 'Light mode' : 'Dark mode'; };
-  let saved = null;
-  try { saved = localStorage.getItem('theme'); } catch (e) {}
-  set(saved === 'dark');
+  // Start in the same light theme on every device; the toggle changes the current view.
+  set(false);
   button.onclick = () => {
-    const dark = !root.classList.contains('dark');
-    set(dark);
-    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+    set(!root.classList.contains('dark'));
   };
   document.body.appendChild(button);
 })();
