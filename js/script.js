@@ -85,50 +85,16 @@
 
 (() => {
   "use strict";
-  const galleryNames = ["Homepage", "Collections", "Products", "Product page"];
-  const projects = [
-    {
-      prefix: "haven-hue-",
-      files: ["homepage", "collections", "featured-products", "product-page"],
-      brand: "Haven & Hue"
-    },
-    {
-      prefix: "maison-sienna-",
-      files: ["homepage", "collections", "products", "product-page"],
-      brand: "Maison Sienna"
-    }
-  ];
-
-  document.querySelectorAll(".work-card").forEach((card, index) => {
-    const project = projects[index];
-    const media = card.querySelector(".work-media");
-    if (!project || !media) return;
-
-    const gallery = document.createElement("div");
-    gallery.className = "shots" + (index === 1 ? " shots-maison" : "");
-    gallery.setAttribute("aria-label", project.brand + " storefront screenshots");
-
-    project.files.forEach((file, imageIndex) => {
-      const figure = document.createElement("figure");
-      const image = document.createElement("img");
-      const caption = document.createElement("figcaption");
-
-      image.src = "images/" + project.prefix + file + ".webp";
-      image.alt = project.brand + " " + galleryNames[imageIndex].toLowerCase();
-      image.loading = "lazy";
-      image.decoding = "async";
-      image.addEventListener("error", () => {
-        const fallback = document.createElement("div");
-        fallback.textContent = "Screenshot unavailable";
-        figure.replaceChild(fallback, image);
-      }, { once: true });
-
-      caption.textContent = galleryNames[imageIndex];
-      figure.append(image, caption);
-      gallery.appendChild(figure);
-    });
-
-    media.replaceWith(gallery);
+  // Tap a screenshot to open it full size.
+  document.querySelectorAll(".work-media img, .feature-image img, .shots img").forEach(image => {
+    const link = document.createElement("a");
+    link.href = image.getAttribute("src");
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.className = "zoom";
+    link.title = "Open full-size screenshot";
+    image.before(link);
+    link.append(image);
   });
 })();
 

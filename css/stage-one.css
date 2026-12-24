@@ -124,3 +124,16 @@ html:not(.dark) .hero .hero-heading .eyebrow span{color:#fff!important;opacity:1
 @media(max-width:380px){
   #about .about-copy h2{font-size:48px}
 }
+
+/* Stage 2: project names sit under the top tiles, not on the screenshots */
+.campaign-mosaic .mosaic-haven,.campaign-mosaic .mosaic-maison{display:flex!important;flex-direction:column;padding:0!important}
+.campaign-mosaic .mosaic-haven img,.campaign-mosaic .mosaic-maison img{position:static!important;flex:1;width:100%;min-height:0;object-fit:cover;object-position:top center;opacity:1!important;filter:none!important}
+.campaign-mosaic .mosaic-haven::before,.campaign-mosaic .mosaic-maison::before{display:none!important}
+.hero .campaign-mosaic .mosaic-haven::after,.hero .campaign-mosaic .mosaic-maison::after{position:static!important;display:block!important;flex:none;width:100%;height:auto!important;padding:9px 8px;background:#172033!important;color:#fff;font:700 13px/1.3 "DM Sans",Arial,sans-serif;opacity:1!important}
+.hero .campaign-mosaic .mosaic-haven::after{content:"Haven & Hue"!important}
+.hero .campaign-mosaic .mosaic-maison::after{content:"Maison Sienna"!important}
+/* Stage 2: whole screenshots, no empty bars, tap to enlarge */
+.zoom{display:block;width:100%;cursor:zoom-in}
+.work-media .zoom img,.feature-image .zoom img{display:block;width:100%;height:auto;object-fit:contain}
+.work-media{height:auto!important;min-height:0!important}
+@media(max-width:640px){.shots .zoom img{aspect-ratio:auto}}
