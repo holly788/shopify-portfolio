@@ -106,11 +106,11 @@
 }
 @media(max-width:360px){
   .container{width:calc(100% - 28px)}
-  .announcement{padding-inline:8px;font-size:6px!important;letter-spacing:.06em!important}
+  .announcement{padding-inline:8px;font-size:11px!important;letter-spacing:.04em!important}
   .header-main{gap:6px}
   .brand-mark{width:42px!important;height:42px!important}
   .brand-name{font-size:24px!important}
-  .brand-sub{font-size:6px!important}
+  .brand-sub{font-size:8px!important}
   .theme-toggle{min-width:62px;padding-inline:7px}
   .menu-toggle{width:40px!important;height:40px!important}
 }
@@ -118,3 +118,9 @@ html,body{max-width:100%;overflow-x:clip}
 *,*::before,*::after{min-width:0}
 img,svg,video,iframe{max-width:100%}
 .contact-links,.contact-bottom,.contact-wrap,.work-grid,.shots,.maison-project{min-width:0;max-width:100%}
+/* Hero label contrast */
+html:not(.dark) .hero .hero-heading .eyebrow span{color:#fff!important;opacity:1}
+/* Keep the About heading inside small screens */
+@media(max-width:380px){
+  #about .about-copy h2{font-size:48px}
+}
