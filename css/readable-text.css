@@ -1,0 +1,106 @@
+/* ENIOLA — supporting text readability pass.
+   Keep display headings unchanged; strengthen body copy, labels and metadata. */
+:where(main) p:not(.eyebrow) {
+  font-size: clamp(15px, 1.05vw, 16.5px) !important;
+  font-weight: 600 !important;
+  line-height: 1.75 !important;
+}
+:where(main) .hero-description,
+:where(main) .intro-copy,
+:where(main) .section-top > p,
+:where(main) .feature-details > p:not(.eyebrow),
+:where(main) .project-note p,
+:where(main) .service-card p,
+:where(main) .scope-note,
+:where(main) .about-story p,
+:where(main) .about-copy > p:not(.eyebrow),
+:where(main) .contact-bottom p,
+:where(main) .maison-details > p:not(.eyebrow),
+:where(main) .maison-note p {
+  font-size: clamp(15px, 1.05vw, 16.5px) !important;
+  font-weight: 600 !important;
+  line-height: 1.75 !important;
+}
+:where(main) .eyebrow,
+:where(main) .service-card > span,
+:where(main) .feature-details dt,
+:where(main) .feature-details dd,
+:where(main) .maison-details dt,
+:where(main) .maison-details dd,
+:where(main) .image-index,
+:where(main) .lookbook-card figcaption,
+:where(main) .skills span,
+:where(main) .maison-capabilities span,
+:where(main) .password-note,
+:where(main) .maison-password,
+:where(main) .shots figcaption {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 1.55 !important;
+}
+:where(main) .service-card > a,
+:where(main) .solid-link,
+:where(main) .contact-button,
+:where(main) .contact-link,
+:where(main) .work-actions,
+:where(main) .work-actions a,
+:where(main) .copy-email {
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  line-height: 1.4 !important;
+}
+:where(.site-footer) .footer-top p,
+:where(.site-footer) .footer-top > a:last-child,
+:where(.site-footer) .footer-bottom {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+}
+@media (max-width: 640px) {
+  :where(main) p:not(.eyebrow),
+  :where(main) .hero-description,
+  :where(main) .intro-copy,
+  :where(main) .section-top > p,
+  :where(main) .feature-details > p:not(.eyebrow),
+  :where(main) .project-note p,
+  :where(main) .service-card p,
+  :where(main) .scope-note,
+  :where(main) .about-story p,
+  :where(main) .about-copy > p:not(.eyebrow),
+  :where(main) .contact-bottom p,
+  :where(main) .maison-details > p:not(.eyebrow),
+  :where(main) .maison-note p {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.7 !important;
+  }
+  :where(main) .eyebrow,
+  :where(main) .service-card > span,
+  :where(main) .feature-details dt,
+  :where(main) .feature-details dd,
+  :where(main) .maison-details dt,
+  :where(main) .maison-details dd,
+  :where(main) .image-index,
+  :where(main) .lookbook-card figcaption,
+  :where(main) .skills span,
+  :where(main) .maison-capabilities span,
+  :where(main) .password-note,
+  :where(main) .maison-password,
+  :where(main) .shots figcaption {
+    font-size: 12px !important;
+  }
+  :where(main) .service-card > a,
+  :where(main) .solid-link,
+  :where(main) .contact-button,
+  :where(main) .contact-link,
+  :where(main) .work-actions,
+  :where(main) .work-actions a,
+  :where(main) .copy-email {
+    font-size: 13px !important;
+  }
+  :where(.site-footer) .footer-top p,
+  :where(.site-footer) .footer-top > a:last-child,
+  :where(.site-footer) .footer-bottom {
+    font-size: 10px !important;
+  }
+}
