@@ -519,3 +519,9 @@ html.dark .category-nav a{color:#f8fafc!important}
 html.dark .category-nav a:hover,html.dark .category-nav a:focus-visible{
   background:#3157D5!important;border-color:#3157D5!important;color:#fff!important;
 }
+
+
+/* Mobile Maison Sienna: the supplied screenshot already contains its headline. */
+@media(max-width:640px){
+  .maison-cover-copy{display:none!important}
+}
