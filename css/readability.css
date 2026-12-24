@@ -189,3 +189,42 @@ body{font-size:16px;line-height:1.7}
   .shots-maison{grid-template-columns:repeat(2,minmax(0,1fr))!important}
   .shots-maison figure:first-child{grid-column:1/-1}
 }
+
+
+/* 24 Dec 2026: keep the mobile palette aligned with the desktop light theme. */
+@media(max-width:640px){
+  html:not(.dark) .site-header,
+  html:not(.dark) .category-nav,
+  html:not(.dark) .category-nav.is-open,
+  html:not(.dark) .menu-toggle{
+    background:#fff!important;
+    color:#172033!important;
+    border-color:#E1E5EB!important;
+  }
+  html:not(.dark) .menu-toggle i{background:#172033!important}
+  html:not(.dark) .category-nav a{
+    background:#eef2f8!important;
+    border-color:#d5ddeb!important;
+    color:#172033!important;
+  }
+  html:not(.dark) .category-nav a:hover,
+  html:not(.dark) .category-nav a:focus-visible{
+    background:#D71920!important;
+    border-color:#D71920!important;
+    color:#fff!important;
+  }
+  html:not(.dark) .service-card,
+  html:not(.dark) .service-card:first-child,
+  html:not(.dark) .service-card:nth-child(n){
+    border-color:#E1E5EB!important;
+  }
+  html:not(.dark) .service-card>a{border-color:#E1E5EB!important}
+  html:not(.dark) .maison-case .section-top h2,
+  html:not(.dark) .maison-case .maison-details h3{color:#172033!important}
+  html:not(.dark) .maison-case .section-top h2 em,
+  html:not(.dark) .maison-case .maison-details h3 em{color:#D71920!important}
+  html:not(.dark) .maison-case .section-top>p,
+  html:not(.dark) .maison-details>p:not(.eyebrow){color:#4b5568!important}
+  html:not(.dark) .maison-details dt{color:#6b7280!important}
+  html:not(.dark) .maison-details dd{color:#172033!important}
+}
