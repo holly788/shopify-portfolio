@@ -1,17 +1,24 @@
-# Holly Eniola — Shopify Portfolio
+# Eniola — Website Design Portfolio
 
-A responsive, editorial-style portfolio showcasing Shopify store setup, theme customisation and product organisation.
+A responsive, multipage portfolio for Shopify storefront design and professional business website services.
 
-## Files
-- `index.html` — portfolio content, Haven & Hue and Maison Sienna case studies.
-- `css/style.css` — responsive visual styling.
-- `js/script.js` — accessible mobile navigation and current footer year.
-- `images/` — existing Haven & Hue project screenshots.
-- `css/maison-sienna.css` — responsive styling for the Maison Sienna case study.
+## Pages
+- `index.html` — homepage and selected work.
+- `services.html` — Shopify and business website services.
+- `about.html` — introduction and approach.
+- `haven-and-hue.html` — home décor Shopify concept case study.
+- `maison-sienna.html` — fashion Shopify concept case study.
+- `contact.html` — email and WhatsApp contact options.
 
-## Important
-Keep the existing `images/` folder in the repository. The HTML references the images using their current filenames and relative paths.
+## Shared assets
+- `css/` — responsive site styling, including the shared multipage refinements in `multipage.css`.
+- `js/script.js` — mobile navigation, theme toggle, screenshot zoom and contact email helper.
+- `images/` — portfolio project screenshots and profile image.
 
-Haven & Hue is a self-directed Shopify development-store demonstration, not a client project. Product names, prices and imagery are illustrative. No supplier, inventory or live fulfilment arrangements are represented.
+Keep the existing `images/` folder and filenames. The HTML pages reference these images using relative paths.
 
-The contact links open the visitor's email application; there is no website form backend.
+## Project disclosures
+Haven & Hue and Maison Sienna are self-directed portfolio concept projects, not client engagements. Their product content and imagery are illustrative. No supplier, inventory, fulfilment or commercial checkout readiness is represented as verified.
+
+## Contact
+The contact links open the visitor's email application or WhatsApp. There is no website form backend.
