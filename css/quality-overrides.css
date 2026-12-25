@@ -1,0 +1,252 @@
+/* Site quality pass — final shared tokens and accessible theme rules.
+   Loaded after legacy styles so one predictable layer controls both themes. */
+:root {
+  color-scheme: light;
+  --brand-blue: #3157D5;
+  --brand-blue-hover: #2443AA;
+  --brand-blue-soft: #EAF0FF;
+  --brand-red: #A51D27;
+  --page-bg: #F8F9FC;
+  --surface: #FFFFFF;
+  --surface-muted: #F1F4F9;
+  --text: #172033;
+  --text-muted: #4B5568;
+  --border: #D8DEE9;
+  --action-bg: #3157D5;
+  --action-text: #FFFFFF;
+  --link: #2443AA;
+  --focus: #2443AA;
+}
+
+html.dark {
+  color-scheme: dark;
+  --brand-blue: #5B7CFA;
+  --brand-blue-hover: #7893FF;
+  --brand-blue-soft: #1A2A50;
+  --brand-red: #FF9298;
+  --page-bg: #090D16;
+  --surface: #101827;
+  --surface-muted: #151F31;
+  --text: #F4F6FC;
+  --text-muted: #C0CAD9;
+  --border: #344158;
+  --action-bg: #5B7CFA;
+  --action-text: #090D16;
+  --link: #B9C8FF;
+  --focus: #A9BBFF;
+}
+
+html:not(.dark), html:not(.dark) body {
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+html.dark, html.dark body, html.dark main {
+  background: var(--page-bg) !important;
+  color: var(--text) !important;
+}
+
+body { color: var(--text); }
+::selection { background: var(--brand-blue-soft); color: var(--text); }
+
+/* Brand hierarchy: blue is primary; red is limited to small editorial details. */
+.announcement {
+  background: var(--brand-blue) !important;
+  color: var(--action-text) !important;
+}
+.brand, .brand-mark { color: var(--brand-blue) !important; }
+.brand-mark { fill: var(--brand-blue) !important; }
+.brand-mark path:nth-child(2) { fill: var(--brand-blue) !important; }
+.brand-mark path:nth-child(3) { stroke: var(--brand-blue) !important; }
+.brand-sub, .footer-brand .brand-sub { color: var(--link) !important; }
+html.dark .brand-sub, html.dark .footer-brand .brand-sub { color: var(--link) !important; }
+
+.feature-details h2, .maison-details h2 {
+  margin: 0 0 16px;
+  font-family: var(--display);
+  font-size: clamp(48px, 5.5vw, 76px);
+  font-weight: 600;
+  line-height: .95;
+  letter-spacing: -.02em;
+}
+.feature-details h2 em, .maison-details h2 em { color: var(--brand-blue) !important; font-style: normal; }
+.section-top h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(46px, 6vw, 78px);
+  font-weight: 600;
+  line-height: .98;
+  letter-spacing: -.025em;
+  color: var(--text);
+}
+.section-top h1 em { color: var(--brand-blue) !important; }
+.contact-wrap h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(62px, 9vw, 120px);
+  font-weight: 600;
+  line-height: .9;
+  letter-spacing: -.02em;
+  color: var(--text);
+}
+.contact-wrap h1 em { color: var(--brand-blue) !important; }
+@media (max-width: 640px) {
+  .contact-wrap h1 { font-size: clamp(47px, 11.5vw, 70px); }
+  .feature-details h2, .maison-details h2 { font-size: 46px; }
+  .section-top h1 { font-size: clamp(42px, 11vw, 54px); }
+}
+.hero-heading {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-left: 5px solid var(--brand-blue) !important;
+  border-top: 1px solid var(--border) !important;
+  box-shadow: none !important;
+}
+.hero-heading .eyebrow,
+.hero-heading h1,
+.hero-heading .hero-description,
+.hero-heading .hero-bottom { color: var(--text) !important; }
+.hero-heading .eyebrow { color: var(--brand-red) !important; }
+.hero-heading h1 em { color: var(--brand-blue) !important; }
+.hero-heading .hero-description { color: var(--text-muted) !important; }
+.hero-heading .hero-bottom { color: var(--text-muted) !important; }
+html.dark .hero-heading {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+  border-left-color: var(--brand-blue) !important;
+}
+html.dark .hero-heading .eyebrow { color: var(--brand-red) !important; }
+html.dark .hero-heading h1 em { color: var(--link) !important; }
+
+.brand-intro { border-left: 4px solid var(--brand-blue) !important; }
+.section-top .eyebrow,
+.feature-details > .eyebrow,
+.maison-details > .eyebrow,
+.about-copy > .eyebrow,
+.contact-wrap > .eyebrow { color: var(--brand-red) !important; }
+.work-status, .work-body .work-status { color: var(--link) !important; }
+.service-number, .service-icon, .service-card > a b,
+.about-copy h2 em, .page-hero h1 em, .profile-copy h2 em { color: var(--brand-blue) !important; }
+
+.header-contact, .solid-link, .feature-details > .solid-link,
+.maison-details .solid-link, .contact-button, .copy-email,
+.theme-toggle, .work-actions .work-button {
+  background: var(--action-bg) !important;
+  border: 1px solid var(--action-bg) !important;
+  color: var(--action-text) !important;
+}
+.header-contact *, .solid-link *, .feature-details > .solid-link *,
+.maison-details .solid-link *, .contact-button *, .copy-email *,
+.theme-toggle *, .work-actions .work-button * { color: var(--action-text) !important; }
+.header-contact:hover, .solid-link:hover, .contact-button:hover,
+.copy-email:hover, .theme-toggle:hover, .work-actions .work-button:hover {
+  background: var(--brand-blue-hover) !important;
+  border-color: var(--brand-blue-hover) !important;
+}
+html:not(.dark) .hero-heading .solid-link {
+  background: var(--brand-blue) !important;
+  border-color: var(--brand-blue) !important;
+  color: #fff !important;
+}
+html:not(.dark) .hero-heading .solid-link * { color: #fff !important; }
+
+.category-nav a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.category-nav a[aria-current="page"] {
+  background: var(--brand-blue) !important;
+  border-color: var(--brand-blue) !important;
+  color: #fff !important;
+}
+html.dark .category-nav a[aria-current="page"] {
+  background: var(--brand-blue) !important;
+  border-color: var(--brand-blue) !important;
+  color: #090D16 !important;
+}
+html.dark .category-nav a { color: var(--text) !important; }
+html.dark .category-nav a:hover,
+html.dark .category-nav a:focus-visible {
+  background: var(--brand-blue) !important;
+  border-color: var(--brand-blue) !important;
+  color: #090D16 !important;
+}
+
+/* Inner pages and home sections: make dark mode genuinely dark, not pale panels with dark text. */
+.page-intro, .profile-copy > p:not(.eyebrow),
+.service-detail > div > p:not(.eyebrow),
+.service-detail li, .home-intro-grid > p:last-child,
+.home-work-card > div > p:not(.work-status),
+.home-work-card h3 { color: var(--text-muted); }
+.service-detail { border-color: var(--border); }
+.service-detail:last-child { border-bottom-color: var(--border); }
+.scope-panel, .home-intro, .home-services { background: var(--surface-muted) !important; color: var(--text) !important; }
+.scope-panel h2, .home-intro h2, .home-services h2 { color: var(--text) !important; }
+.scope-panel > p:not(.eyebrow), .home-services-inner > div > p:last-child { color: var(--text-muted) !important; }
+.home-work-card { background: var(--surface) !important; border-color: var(--border) !important; color: var(--text) !important; }
+.home-work-card h3 { color: var(--text) !important; }
+.home-work-card > div > p:not(.work-status) { color: var(--text-muted) !important; }
+.home-work-card > div > a { color: var(--link) !important; }
+.profile-photo { background: var(--surface-muted) !important; }
+html.dark .page-intro,
+html.dark .profile-copy > p:not(.eyebrow),
+html.dark .service-detail > div > p:not(.eyebrow),
+html.dark .service-detail li,
+html.dark .home-intro-grid > p:last-child,
+html.dark .home-work-card > div > p:not(.work-status),
+html.dark .scope-panel > p:not(.eyebrow),
+html.dark .home-services-inner > div > p:last-child { color: var(--text-muted) !important; }
+html.dark .scope-panel,
+html.dark .home-intro,
+html.dark .home-services { background: var(--surface-muted) !important; color: var(--text) !important; }
+html.dark .scope-panel h2,
+html.dark .home-intro h2,
+html.dark .home-services h2,
+html.dark .home-work-card h3 { color: var(--text) !important; }
+html.dark .home-work-card { background: var(--surface) !important; border-color: var(--border) !important; }
+html.dark .home-work-card > div > a { color: var(--link) !important; }
+html.dark .service-detail { border-color: var(--border) !important; }
+html.dark .profile-photo { background: var(--surface-muted) !important; }
+
+/* Project case-study framing uses the portfolio palette; the supplied store screenshots stay untouched. */
+.work-card, .feature-image, .about-image, .maison-case,
+.service-card, .contact-section, .site-footer {
+  border-color: var(--border);
+}
+.work-card, .service-card { border-top-color: var(--brand-blue) !important; }
+.feature-image { border-top-color: var(--brand-blue) !important; }
+.service-card { background-image: none !important; }
+html.dark .work-card, html.dark .service-card,
+html.dark .project-note, html.dark .maison-note,
+html.dark .about-image { background: var(--surface) !important; border-color: var(--border) !important; }
+html.dark .service-card h3, html.dark .home-work-card h3 { color: var(--text) !important; }
+html.dark .service-card p { color: var(--text-muted) !important; }
+html.dark .service-card > a { color: var(--text) !important; border-color: var(--border) !important; }
+html.dark .service-card > a b, html.dark .service-icon { color: var(--brand-blue) !important; }
+
+/* Keyboard focus: a clear blue focus ring in both themes, never colour-only state. */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 2px var(--surface) !important;
+}
+.skip-link:focus { background: var(--brand-blue) !important; color: #fff !important; }
+button, .header-contact, .solid-link, .contact-button, .work-button,
+.category-nav a, .theme-toggle, .copy-email { touch-action: manipulation; }
+.header-contact, .contact-button, .solid-link, .theme-toggle,
+.copy-email, .menu-toggle { min-height: 44px; }
+@media (max-width: 640px) {
+  .category-nav a { min-height: 48px; }
+  .header-contact, .contact-button, .solid-link, .theme-toggle,
+  .copy-email, .menu-toggle { min-height: 44px; }
+}
+
+/* Honour user motion preferences and avoid forced smooth scrolling. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
