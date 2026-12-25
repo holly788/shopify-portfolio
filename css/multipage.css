@@ -75,3 +75,18 @@ html:not(.dark) .category-nav a:hover,html:not(.dark) .category-nav a[aria-curre
 @media(max-width:800px){.about-profile{grid-template-columns:1fr}.profile-photo{max-width:520px}.home-intro-grid{grid-template-columns:1fr;gap:18px}.page-cta-inner,.home-services-inner{align-items:flex-start;flex-direction:column}.page-cta .contact-button,.home-services .contact-button{width:100%;justify-content:space-between}.service-detail{grid-template-columns:55px minmax(0,1fr)}}
 @media(max-width:640px){.page-hero{padding-top:58px}.page-hero h1{font-size:clamp(42px,11vw,64px)}.page-intro{font-size:16px}.home-work-grid{grid-template-columns:1fr}.service-detail{grid-template-columns:36px minmax(0,1fr);gap:12px;padding:28px 0}.service-detail ul{grid-template-columns:1fr}.scope-panel{margin-bottom:65px}.home-hero{padding-top:14px}.home-hero .hero-heading{padding:30px 22px}.home-hero .hero-title{font-size:clamp(42px,11vw,60px)}}
 @media(prefers-reduced-motion:reduce){.home-work-image img{transition:none}.home-work-image:hover img{transform:none}}
+
+/* Final colour and shared-page consistency checks */
+.theme-toggle{border-color:#c62828!important;background:#c62828!important}
+.theme-toggle:hover{background:#991b1b!important}
+.feature-details>.password-note{border-color:#c62828!important}
+.maison-details .solid-link,.feature-details .solid-link{background:#c62828!important}
+html:not(.dark) .maison-case h2 em,html:not(.dark) .maison-case h3 em,
+html.dark .maison-case h2 em,html.dark .maison-case h3 em{color:#c62828!important}
+html:not(.dark) .feature-details h3 em,html.dark .feature-details h3 em{color:#c62828!important}
+html:not(.dark) .contact-link,html.dark .contact-link{color:#c62828!important}
+html:not(.dark) .copy-email,html.dark .copy-email{background:#c62828!important;border-color:#c62828!important;color:#fff!important}
+@media(max-width:640px){
+  .category-nav{max-height:calc(100vh - 120px);overflow-y:auto}
+  .category-nav a{min-height:44px}
+}
