@@ -61,6 +61,30 @@ body { color: var(--text); }
 .brand-sub, .footer-brand .brand-sub { color: var(--link) !important; }
 html.dark .brand-sub, html.dark .footer-brand .brand-sub { color: var(--link) !important; }
 
+.section-top h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(46px, 6vw, 78px);
+  font-weight: 600;
+  line-height: .98;
+  letter-spacing: -.025em;
+  color: var(--text);
+}
+.section-top h1 em { color: var(--brand-blue) !important; }
+.contact-wrap h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(62px, 9vw, 120px);
+  font-weight: 600;
+  line-height: .9;
+  letter-spacing: -.02em;
+  color: var(--text);
+}
+.contact-wrap h1 em { color: var(--brand-blue) !important; }
+@media (max-width: 640px) {
+  .contact-wrap h1 { font-size: clamp(47px, 11.5vw, 70px); }
+  .section-top h1 { font-size: clamp(42px, 11vw, 54px); }
+}
 .hero-heading {
   background: var(--surface) !important;
   color: var(--text) !important;
