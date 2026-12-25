@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#F7F8FC" id="theme-color">
   <link rel="icon" type="image/svg+xml" href="images/eniola-mark.svg">
   <title>Maison Sienna Case Study | Eniola</title>
-  <script>try{if(localStorage.getItem('eniola-theme')==='dark')document.documentElement.classList.add('dark')}catch(_){}</script>
+  <script>try{const t=localStorage.getItem('eniola-theme');if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(_){}</script>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=blue-black-white-20261212">
   <link rel="stylesheet" href="css/update.css?v=blue-black-white-20261212">
