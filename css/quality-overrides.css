@@ -250,3 +250,110 @@ button, .header-contact, .solid-link, .contact-button, .work-button,
     scroll-behavior: auto !important;
   }
 }
+
+
+/* Dark-theme text legibility correction — 26 Dec 2026.
+   Keep text off pure black/white, but give every content role a clear contrast level. */
+html.dark {
+  --text: #F4F6FC;
+  --text-muted: #D0D8E6;
+  --link: #C4D1FF;
+  --brand-blue: #AFC2FF;
+  --brand-blue-hover: #D0DAFF;
+  --focus: #D0DAFF;
+}
+
+/* Explicit legacy colours that were staying dark after the theme switched. */
+html.dark .about-copy .about-lead,
+html.dark .about-story p,
+html.dark .profile-copy > p:not(.eyebrow),
+html.dark .page-intro,
+html.dark .service-detail > div > p:not(.eyebrow),
+html.dark .service-detail li,
+html.dark .scope-panel > p:not(.eyebrow),
+html.dark .home-intro-grid > p:last-child,
+html.dark .home-services-inner > div > p:last-child,
+html.dark .home-work-card > div > p:not(.work-status),
+html.dark .feature-details > p:not(.eyebrow),
+html.dark .maison-details > p:not(.eyebrow),
+html.dark .project-note p,
+html.dark .maison-note p,
+html.dark .contact-bottom p,
+html.dark .password-note,
+html.dark .maison-password {
+  color: var(--text-muted) !important;
+}
+
+html.dark .about-copy h2,
+html.dark .profile-copy h2,
+html.dark .service-detail h2,
+html.dark .scope-panel h2,
+html.dark .home-intro h2,
+html.dark .home-services h2,
+html.dark .home-work-card h3,
+html.dark .feature-details h2,
+html.dark .maison-details h2,
+html.dark .section-top h2,
+html.dark .contact-wrap h1,
+html.dark .page-hero h1 {
+  color: var(--text) !important;
+}
+
+/* Desaturated blue is used for text links and highlighted headings in dark mode. */
+html.dark .about-copy h2 em,
+html.dark .profile-copy h2 em,
+html.dark .service-number,
+html.dark .service-icon,
+html.dark .service-card > a b,
+html.dark .service-card > a,
+html.dark .work-status,
+html.dark .work-body .work-status,
+html.dark .home-work-card > div > a,
+html.dark .feature-details h2 em,
+html.dark .maison-details h2 em,
+html.dark .section-top h1 em,
+html.dark .page-hero h1 em,
+html.dark .contact-wrap h1 em,
+html.dark .brand-sub,
+html.dark .footer-brand .brand-sub,
+html.dark .contact-email,
+html.dark .contact-link {
+  color: var(--link) !important;
+}
+
+/* Keep navigation, cards, forms and footer text readable in both themes. */
+html.dark .category-nav a,
+html.dark .header-note,
+html.dark .footer-top p,
+html.dark .footer-top > a:last-child,
+html.dark .footer-bottom,
+html.dark .service-card p,
+html.dark .service-card > span,
+html.dark .skills span,
+html.dark .contact-links,
+html.dark .contact-link span {
+  color: var(--text-muted) !important;
+}
+html.dark .service-card > a,
+html.dark .skills span {
+  border-color: var(--border) !important;
+}
+html.dark .contact-link:hover,
+html.dark .contact-link:focus-visible {
+  color: #FFFFFF !important;
+}
+html.dark .maison-case .section-top > p,
+html.dark .maison-case .maison-details > p:not(.eyebrow),
+html.dark .maison-case .project-note p,
+html.dark .maison-case .maison-password,
+html.dark .maison-case .maison-capabilities span,
+html.dark .maison-case .shots-maison figcaption {
+  color: var(--text-muted) !important;
+}
+html.dark .maison-case .maison-details dt {
+  color: #C0CAD9 !important;
+}
+html.dark .maison-case .maison-details dd,
+html.dark .maison-case .project-note strong {
+  color: var(--text) !important;
+}
