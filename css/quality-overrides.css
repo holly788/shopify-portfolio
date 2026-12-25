@@ -217,7 +217,7 @@ html.dark .profile-photo { background: var(--surface-muted) !important; }
 .service-card { background-image: none !important; }
 html.dark .work-card, html.dark .service-card,
 html.dark .project-note, html.dark .maison-note,
-html.dark .about-image { background-color: var(--surface) !important; border-color: var(--border) !important; }
+html.dark .about-image { background: var(--surface) !important; border-color: var(--border) !important; }
 html.dark .service-card h3, html.dark .home-work-card h3 { color: var(--text) !important; }
 html.dark .service-card p { color: var(--text-muted) !important; }
 html.dark .service-card > a { color: var(--text) !important; border-color: var(--border) !important; }
