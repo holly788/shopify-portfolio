@@ -61,15 +61,15 @@
     button.textContent = dark ? "LIGHT" : "DARK";
     button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
     button.setAttribute("aria-pressed", String(dark));
-    if (themeMeta) themeMeta.setAttribute("content", dark ? "#111827" : "#F7F8FC");
+    if (themeMeta) themeMeta.setAttribute("content", dark ? "#090D16" : "#F8F9FC");
   };
 
-  let savedTheme = "light";
+  let savedTheme = null;
   try {
-    savedTheme = localStorage.getItem("eniola-theme") || "light";
+    savedTheme = localStorage.getItem("eniola-theme");
   } catch (_) {}
-
-  setTheme(savedTheme === "dark");
+  const systemPrefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  setTheme(savedTheme ? savedTheme === "dark" : Boolean(systemPrefersDark));
 
   button.addEventListener("click", () => {
     const dark = !root.classList.contains("dark");
