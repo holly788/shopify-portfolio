@@ -357,3 +357,293 @@ html.dark .maison-case .maison-details dd,
 html.dark .maison-case .project-note strong {
   color: var(--text) !important;
 }
+
+
+/* ==========================================================
+   FULL DARK THEME SYSTEM — consistent surfaces and hierarchy
+   Applies to the portfolio interface only. Project/store images
+   remain image assets and are not recoloured.
+   ========================================================== */
+html.dark {
+  color-scheme: dark;
+  --page-bg: #0B1020;
+  --surface: #111A2B;
+  --surface-raised: #172338;
+  --surface-soft: #1B2940;
+  --text: #F5F7FC;
+  --text-muted: #D2DAE8;
+  --text-subtle: #AEBBD0;
+  --border: #34435C;
+  --border-strong: #465875;
+  --brand-blue: #AFC4FF;
+  --brand-blue-hover: #D1DDFF;
+  --brand-blue-soft: #26385D;
+  --link: #C5D4FF;
+  --focus: #D1DDFF;
+  --action-bg: #AFC4FF;
+  --action-text: #10182A;
+  --brand-red: #FF9AA3;
+}
+
+/* One coherent base instead of the previous near-black / grey mix. */
+html.dark,
+html.dark body,
+html.dark body main,
+html.dark body .inner-page {
+  background: var(--page-bg) !important;
+  color: var(--text) !important;
+}
+html.dark body {
+  -webkit-font-smoothing: antialiased;
+}
+html.dark body :where(h1,h2,h3,h4,h5,h6,strong,b) {
+  color: var(--text);
+}
+html.dark body :where(p,li,dd,figcaption,blockquote,label,legend,dt) {
+  color: var(--text-muted);
+}
+html.dark body :where(.eyebrow,.header-note,.hero-bottom,.campaign-top,
+.campaign-caption,.footer-top p,.footer-top>a:last-child,.footer-bottom,
+.service-card>span,.scope-note,.password-note,.about-image p,
+.feature-details dt,.maison-details dt,.work-status,.work-body .work-status) {
+  color: var(--text-subtle) !important;
+}
+html.dark body :where(a:not(.header-contact):not(.solid-link):not(.contact-button):not(.copy-email):not(.work-button)) {
+  color: var(--link);
+}
+html.dark body :where(a:hover,a:focus-visible) {
+  color: #FFFFFF;
+}
+
+/* Header, navigation and announcement */
+html.dark .site-header,
+html.dark .category-nav,
+html.dark .category-nav.is-open,
+html.dark .site-footer {
+  background: #0D1525 !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+html.dark .site-header,
+html.dark .category-nav,
+html.dark .category-nav a,
+html.dark .footer-bottom,
+html.dark .footer-top {
+  border-color: var(--border) !important;
+}
+html.dark .brand-name,
+html.dark .footer-brand .brand-name { color: #FFFFFF !important; }
+html.dark .brand-sub,
+html.dark .footer-brand .brand-sub { color: var(--link) !important; }
+html.dark .category-nav a { color: var(--text-muted) !important; }
+html.dark .category-nav a:hover,
+html.dark .category-nav a[aria-current="page"] {
+  background: var(--brand-blue-soft) !important;
+  border-color: var(--brand-blue) !important;
+  color: #FFFFFF !important;
+}
+html.dark .announcement {
+  background: #26385D !important;
+  color: #F5F7FC !important;
+}
+html.dark .menu-toggle {
+  background: var(--surface-raised) !important;
+  border-color: var(--border-strong) !important;
+}
+html.dark .menu-toggle i { background: #F5F7FC !important; }
+
+/* Hero, campaign frame, introductory and content sections */
+html.dark .hero-heading,
+html.dark .campaign-frame,
+html.dark .campaign-image,
+html.dark .brand-intro,
+html.dark .services-section,
+html.dark .feature-image,
+html.dark .about-image,
+html.dark .contact-section,
+html.dark .page-cta,
+html.dark .home-intro,
+html.dark .home-services,
+html.dark .scope-panel,
+html.dark .project-note,
+html.dark .maison-note,
+html.dark .contact-section,
+html.dark .home-work-card,
+html.dark .work-card,
+html.dark .service-card {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+html.dark .hero-heading {
+  background: linear-gradient(145deg, #17243A 0%, #111A2B 72%) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-left: 4px solid var(--brand-blue) !important;
+  box-shadow: none !important;
+}
+html.dark .hero-heading .eyebrow,
+html.dark .hero-heading h1,
+html.dark .hero-heading .hero-description,
+html.dark .hero-heading .hero-bottom { color: var(--text) !important; }
+html.dark .hero-heading .hero-description { color: var(--text-muted) !important; }
+html.dark .campaign-frame { background: #0E1728 !important; }
+html.dark .campaign-image { background: #0B1423 !important; }
+html.dark .brand-intro,
+html.dark .home-intro,
+html.dark .home-services,
+html.dark .scope-panel { background: var(--surface-raised) !important; }
+html.dark .feature-image,
+html.dark .about-image { background: #0F192A !important; }
+html.dark .project-note,
+html.dark .maison-note { background: var(--surface-raised) !important; }
+html.dark .project-note p,
+html.dark .maison-note p { color: var(--text-muted) !important; }
+html.dark .project-note strong { color: var(--text) !important; }
+html.dark .home-work-card { background: var(--surface) !important; }
+html.dark .home-work-image { background: #0E1728 !important; }
+html.dark .home-work-card h3,
+html.dark .home-work-card p:not(.work-status) { color: var(--text-muted) !important; }
+html.dark .home-work-card h3 { color: var(--text) !important; }
+html.dark .home-work-card a { color: var(--link) !important; }
+
+/* Main typography and accent treatments */
+html.dark body :where(.hero h1,.intro-grid h2,.section-top h1,
+.section-top h2,.feature-details h2,.feature-details h3,
+.gallery-heading h3,.service-card h3,.about-copy h2,
+.profile-copy h2,.contact-wrap h1,.contact-wrap h2,
+.page-hero h1,.scope-panel h2,.home-intro h2,.home-services h2,
+.service-detail h2,.maison-details h2,.maison-details h3) {
+  color: var(--text) !important;
+}
+html.dark body :where(h1 em,h2 em,h3 em,.service-number,
+.service-icon,.service-card>a b,.about-monogram,
+.brand-mark,.work-status,.home-work-card .work-status) {
+  color: var(--link) !important;
+}
+html.dark .section-top .eyebrow,
+html.dark .feature-details>.eyebrow,
+html.dark .maison-details>.eyebrow,
+html.dark .about-copy>.eyebrow,
+html.dark .contact-wrap>.eyebrow,
+html.dark .page-hero>.eyebrow {
+  color: var(--text-subtle) !important;
+}
+
+/* About page: explicitly override inherited legacy dark charcoal text. */
+html.dark .about-copy .about-lead,
+html.dark .about-copy>p:not(.eyebrow):not(.about-lead),
+html.dark .about-story p,
+html.dark .profile-copy>p:not(.eyebrow),
+html.dark .page-intro {
+  color: var(--text-muted) !important;
+}
+html.dark .about-copy .about-lead {
+  color: var(--text) !important;
+}
+
+/* Services page and service cards */
+html.dark .service-detail,
+html.dark .service-detail:last-child,
+html.dark .service-card,
+html.dark .service-card>a,
+html.dark .service-detail ul,
+html.dark .feature-details dl,
+html.dark .feature-details dl div,
+html.dark .gallery-heading,
+html.dark .footer-bottom {
+  border-color: var(--border) !important;
+}
+html.dark .service-detail>div>p:not(.eyebrow),
+html.dark .service-detail li,
+html.dark .service-card p,
+html.dark .scope-panel>p:not(.eyebrow),
+html.dark .home-intro-grid>p:last-child,
+html.dark .home-services-inner>div>p:last-child {
+  color: var(--text-muted) !important;
+}
+html.dark .service-card h3,
+html.dark .service-card>a { color: var(--text) !important; }
+html.dark .service-card>a b,
+html.dark .service-number,
+html.dark .service-icon { color: var(--link) !important; }
+html.dark .service-detail li::before { background: var(--brand-blue) !important; }
+
+/* Project details, labels, metadata and contact details */
+html.dark .feature-details>p:not(.eyebrow),
+html.dark .maison-details>p:not(.eyebrow),
+html.dark .contact-bottom p,
+html.dark .contact-links,
+html.dark .contact-link span,
+html.dark .maison-case .section-top>p,
+html.dark .maison-case .maison-capabilities span,
+html.dark .maison-case .shots-maison figcaption,
+html.dark .maison-case .maison-password,
+html.dark .password-note {
+  color: var(--text-muted) !important;
+}
+html.dark .feature-details dt,
+html.dark .maison-details dt { color: var(--text-subtle) !important; }
+html.dark .feature-details dd,
+html.dark .maison-details dd,
+html.dark .maison-case .project-note strong { color: var(--text) !important; }
+html.dark .password-note code,
+html.dark .maison-password code {
+  background: var(--surface-soft) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+}
+html.dark .contact-email,
+html.dark .contact-link,
+html.dark .footer-bottom a { color: var(--link) !important; }
+
+/* Inputs, buttons and interactive controls */
+html.dark :where(input,textarea,select) {
+  background: #0E1728 !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+html.dark :where(input,textarea,select)::placeholder {
+  color: var(--text-subtle) !important;
+  opacity: 1;
+}
+html.dark :where(button,.header-contact,.solid-link,.feature-details>.solid-link,
+.maison-details .solid-link,.contact-button,.copy-email,.theme-toggle,
+.work-actions .work-button) {
+  background: var(--action-bg) !important;
+  border: 1px solid var(--action-bg) !important;
+  color: var(--action-text) !important;
+}
+html.dark :where(button,.header-contact,.solid-link,.contact-button,
+.copy-email,.theme-toggle,.work-actions .work-button) :where(span,b,strong,svg) {
+  color: var(--action-text) !important;
+}
+html.dark :where(button,.header-contact,.solid-link,.contact-button,
+.copy-email,.theme-toggle,.work-actions .work-button):hover {
+  background: var(--brand-blue-hover) !important;
+  border-color: var(--brand-blue-hover) !important;
+  color: #10182A !important;
+}
+html.dark .contact-link {
+  color: var(--link) !important;
+  background: transparent !important;
+  border-color: var(--border) !important;
+}
+html.dark .contact-link:hover {
+  background: var(--brand-blue-soft) !important;
+  border-color: var(--brand-blue) !important;
+  color: #FFFFFF !important;
+}
+html.dark :where(a,button,input,select,textarea,[tabindex]):focus-visible {
+  outline: 3px solid var(--focus) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 2px var(--page-bg) !important;
+}
+
+/* Gallery captions retain their existing high-contrast white treatment.
+   Do not apply CSS filters to project imagery or embedded store previews. */
+html.dark .lookbook-card figcaption { color: var(--text) !important; }
+html.dark .lookbook-card figcaption span { color: var(--link) !important; }
+html.dark img,
+html.dark picture,
+html.dark video,
+html.dark iframe { filter: none !important; }
